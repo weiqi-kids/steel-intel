@@ -1,0 +1,16 @@
+{
+  "total_raw": 540,
+  "dup_title": 274,
+  "no_date": 0,
+  "too_old": 162,
+  "gate1_fail": 21,
+  "gate2_fail": 17,
+  "passed": 66,
+  "gate2_samples": [
+    "BHP Group Ltd Stock (BHP) Opened Up by 3.10% on Nov 27: A Full Analysis - TradingKey",
+    "Rio Tinto upgraded to Buy by UBS as valuation becomes attractive - Yahoo Finance UK",
+    "Rio Tinto Risk-Reward Improving After AI-Driven Sell-Off, Softer Commodity Prices, UBS Says - market",
+    "Fortescue Ltd (FVJA.HM) stock price, news, quote and history - Yahoo Finance Australia",
+    "Fortescue Ltd (FVJA.HM) stock price, news, quote and history - Yahoo Finance Australia"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-30",
+  "total_events": 56,
+  "by_company": {
+    "rio_tinto": {
+      "count": 10,
+      "sentiment_avg": -0.15
+    },
+    "bhp": {
+      "count": 1,
+      "sentiment_avg": -1.0
+    },
+    "arcelormittal": {
+      "count": 14,
+      "sentiment_avg": 0.0
+    },
+    "nippon_steel": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "us_steel": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "tata_steel": {
+      "count": 9,
+      "sentiment_avg": 0.0
+    },
+    "nucor": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "hyundai_steel": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "capacity_utilization": {
+      "count": 3,
+      "sentiment_avg": -0.17
+    },
+    "industry_general": {
+      "count": 43,
+      "sentiment_avg": 0.0
+    },
+    "trade_policy": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "coking_coal_scrap": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
