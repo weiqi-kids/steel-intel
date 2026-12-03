@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:37:13.609773Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nippon_steel-2026-12-03-005",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "U.S. Steel aligning fiscal schedule with Nippon Steel - nwitimes.com",
+      "companies": [
+        "nippon_steel",
+        "us_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdWRGdVhySkZFR296Q0hzLXVuY2x1MzR4dVN6aEJxNERkOTNNR0RnWGtQemlNRmlEYjExUkZEeXRWbkRpelpvV3NkQnZNeExMY01BWlpYSTFBanJtSEktOXE5dDVnQV9ZRVRYODBLSm5PUHQtNURKdDBTYkI1REY4UUt5T2RsX3Bx?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_steel-2026-12-03-016",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Port Bond Approval - BigGo Finance",
+      "companies": [
+        "hyundai_steel",
+        "posco"
+      ],
+      "related": {
+        "customers": [
+          "hyundai_steel"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SQ0VyWmY0Ml95SW1EdFA3M2RVZm9sWVpERlRFOVpVbmszM2ZmMmNKUkRXZTBtVE5hejIxNmMzS1B0RG5wVS1majJURTRWY2oxMy0tYU5WaElsWVNkanI3TUdpb2lFVDFsam1IZlh0WFM2RUJoTGc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "arcelormittal-2026-12-03-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ArcelorMittal Belgium extends rail freight agreement - EUROMETAL",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjdmSHZrZnNRYXk2b2FTQVhHTTkyT3ZPQmdJU3kwMm9FN2VKYkVkcFlCSm1YdEEzRUpsSXJiY3lxU01UM092Y3l1RlhBZFdYemU4LUNZOFNxdDFqRUhOTnVXaUlvUDNEOHE0U2RHQjdJa21TY3NOOGs4SGFNS3p5RQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "arcelormittal-2026-12-03-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ArcelorMittal Selects Danieli to Supply 2-Million-Tonne EAF for $1.4 Billion Dunkirk Project - megaproject.com",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMmwxeWlBVW04bnNVcmV3RGIwTUJVMmEwSTFpQUdKczRkSzRYdHdIYnI4Nm5mTU43NHFjY0pjZ25ROUxiT3c1dnBmMjlVM3RsYXpPem1UTnJVeWdVa09ZVUVuTlpGTDY0c2JydUJqM0VuVWJvdHVnZGtHVTE1QzE1ekZRMUVwS01EU3V2QnVVVldPS2g2SGdNQUE4Nl8tWE95V0xWb204WUtjVFA1STdtZWtYY0l3YTU1SUQ0blByVzBZc0Jr?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "arcelormittal-2026-12-03-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ArcelorMittal Kryvyi Rih to halt production at year-end amid shelling and cost pressures - Yieh Corp.",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSC0yTFdzcDFkVHFHUnBmQXNfSExKTmVtNkY2TThKUWtUTXEwQlZTU0w4MVdSNUVpcTRfdHhBTTJYRy14TVNOcnNDZzJjWmtDYXlld2dnNEVXUm9OY2d3STMtYUd5VWpYLVh3ajRKM1pWbC1hT1M0b3E5NVVuYXV5dHN6eXJsTGpYLVJ2Z0ZXSXhELUlwbWVXV3dySnd4WVdNMG5pWWR4NThDNUpWQjktak02cWRPWHJFMW9XSA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 22,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 21,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "cleveland_cliffs",
+        "count": 5
+      },
+      {
+        "id": "tata_steel",
+        "count": 4
+      },
+      {
+        "id": "arcelormittal",
+        "count": 3
+      },
+      {
+        "id": "nippon_steel",
+        "count": 3
+      },
+      {
+        "id": "us_steel",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 16
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 543,
+    "dup_title": 264,
+    "too_old": 169,
+    "gate1_blocked": 16,
+    "gate2_blocked": 19,
+    "passed": 75,
+    "pass_rate": "26.9%",
+    "gate2_block_rate": "6.8%",
+    "gate2_samples": [
+      "Rio Tinto eyes low-carbon bauxite processing with Japan’s $5m MWCC microwave tech - AL Circle",
+      "Rio Tinto upgraded to Buy by UBS as valuation becomes attractive - Yahoo Finance UK",
+      "Rio Tinto stock rating upgraded to Buy by UBS on improved risk-reward - Investing.com",
+      "State-backed IDC makes offer to buy out ArcelorMittal South Africa - Reuters",
+      "IDC not seeking long-term control of ArcelorMittal South Africa, minister says - Reuters"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 22 則事件，焦點為Cleveland-Cliffs、塔塔鋼鐵、安賽樂米塔爾相關動態：「U.S. Steel aligning fiscal schedule with Nippon Steel - n...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "U.S. Steel aligning fiscal schedule with Nippon Steel - nwitimes.com（鋼鐵產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Netwo...（鋼鐵產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 543,
+  "dup_title": 264,
+  "no_date": 0,
+  "too_old": 169,
+  "gate1_fail": 16,
+  "gate2_fail": 19,
+  "passed": 75,
+  "gate2_samples": [
+    "Rio Tinto eyes low-carbon bauxite processing with Japan’s $5m MWCC microwave tech - AL Circle",
+    "Rio Tinto upgraded to Buy by UBS as valuation becomes attractive - Yahoo Finance UK",
+    "Rio Tinto stock rating upgraded to Buy by UBS on improved risk-reward - Investing.com",
+    "State-backed IDC makes offer to buy out ArcelorMittal South Africa - Reuters",
+    "IDC not seeking long-term control of ArcelorMittal South Africa, minister says - Reuters"
+  ]
+}
