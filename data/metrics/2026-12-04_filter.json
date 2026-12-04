@@ -1,0 +1,16 @@
+{
+  "total_raw": 545,
+  "dup_title": 285,
+  "no_date": 0,
+  "too_old": 152,
+  "gate1_fail": 11,
+  "gate2_fail": 26,
+  "passed": 71,
+  "gate2_samples": [
+    "Vale S.A. (VALE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Rio Tinto smelter decarbonisation advances with 1.1 GW solar farm’s CIS tender success - pv magazine",
+    "Rio Tinto Reports Vested Bonus Deferral Awards and Share Sales - TipRanks",
+    "Rio Tinto Group (LSE:RIO) Rises After Boron Sale Report As Undervalued Case Returns - Yahoo Finance",
+    "Rio Tinto plc Stock 12‑Month Price Target Cut to GBX 7,602.42, Implies 23% Upside - TradingView"
+  ]
+}
