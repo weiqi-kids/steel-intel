@@ -1,0 +1,16 @@
+{
+  "total_raw": 546,
+  "dup_title": 350,
+  "no_date": 0,
+  "too_old": 132,
+  "gate1_fail": 13,
+  "gate2_fail": 24,
+  "passed": 27,
+  "gate2_samples": [
+    "Rio Tinto Group (LSE:RIO) Rises After Boron Sale Report As Undervalued Case Returns - Yahoo Finance",
+    "Rio Tinto Plc Stock 12‑Month Price Target Raised to $96.9, Implies 21% Upside - TradingView",
+    "JP Morgan upgrades Rio Tinto as miners offer value after 30% correction - Proactive financial news",
+    "Rio Tinto smelter decarbonisation advances with 1.1 GW solar farm’s CIS tender success - pv magazine",
+    "SunCoke Energy, Inc. (SXC) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}
