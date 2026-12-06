@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:43:42.031849Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rio_tinto-2026-12-06-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Binding offers land for Rio Tinto’s $7b power assets; Blackstone out - AFR",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHY0cVdyckZJb3BDZ3VOS1lrMVNuX2xjdGJNaDFLV0c0eXhZam5UMk5mYkJPWHJDTmY4WGlRWGZVT2t1dG04OEtIMWdaaVJSbEtUbW5RSXhKZExRYkU5RXQ5dkdzeWNfbjVJLWFRNFhYNU5TeFVsUENwZC1Zd052cTZTR213UXdJWnU4SFV4ZHZudldnQVNLaXdHWDdsR1BLbWZmbmVUWFVlc3FiNmhVelc2eFM?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "suncoke-2026-12-06-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SunCoke Energy Inc (S01.SG) Seasonal returns chart - Yahoo Finance UK",
+      "companies": [
+        "suncoke"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GeE1ZT0RzT3hHNjJZZGlLWTAzOWV2d3JYVzdDeVlvb2ZHMXBNazhyU3JRdGdaNjVLQzVaallrRFlTM1NmQVdjazVDUDlsMHRTZi1lTDB1M3VlNjlGSkItMWJ1TG8?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-06-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "In Chiba, world’s first carbon capture for steel faces cost and community challenges - The Japan Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVJ6SGFIWjBuS0EyYzczejZDTGNNOXZIQU84Uks1d1lsMkxBVWhUN1JMTDdHWG9aclVOc2Q5Ym5CVUJyVXVNelVmNnN2b0ZIdkJhQ3kwZ0tnSGtXd0tjckZBNzdSLVZKLXp6OEtGWTFHMHZ4QlJYQ0ZkU2pIdFA5eXRITnVaWlJ0Vzc2UjdWZDhqZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tata_steel-2026-12-06-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tata Steel's Europe Business: Why Its Expansion Faced Challenges - HDFC Sky",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXBJNFhDRjIyUU5BQi1rOTlMWk1ROEhLUEk1UzNzcGFwNzB5bkphWS1reUhQOWlGZFJmX1ozS01PZDNlMndyb0tGUmllM3NpNUdwVGxzZk1iMU5JRlhEMjZaS045VkFRa3FiUjh0RFVHWDAyZ3V4LXVFWEVfSUdLV0F5bWRYT2pFRUJ4Rk9ycm1RaFMzMnNSM1BkVHc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-06-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "A retired US Steel manager shares a love of eagles with the next generation | KD Sunday Spotlight - CBS News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3ZRcWxvMVZLcUU4WVY0ZHNIM1VqSDRXX2NTQ29MN1FjbkNkTV9WWEpIMDBoWmZMVmt3Qk5udElNMzJmUy1ZT0d0WVBtS1I5VnBVQ0p6bS05TjhLN0J6TDF6ZkQyajI4SXJPUkN0ZkxLd0d3WFQ0VWYyalhkVWNHSFlKenlCb3lmQUFFN0Rn?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "coking_coal_scrap": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rio_tinto",
+        "count": 1
+      },
+      {
+        "id": "suncoke",
+        "count": 1
+      },
+      {
+        "id": "tata_steel",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "coking_coal_scrap",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 545,
+    "dup_title": 355,
+    "too_old": 140,
+    "gate1_blocked": 15,
+    "gate2_blocked": 21,
+    "passed": 14,
+    "pass_rate": "7.4%",
+    "gate2_block_rate": "11.1%",
+    "gate2_samples": [
+      "Rio Tinto smelter decarbonisation advances with 1.1 GW solar farm’s CIS tender success - pv magazine",
+      "Rio Tinto Group (LSE:RIO) Rises After Boron Sale Report As Undervalued Case Returns - Yahoo Finance",
+      "JP Morgan upgrades Rio Tinto as miners offer value after 30% correction - Yahoo Finance",
+      "Should Value Investors Buy SunCoke Energy (SXC) Stock? - Yahoo Finance",
+      "SunCoke Energy, Inc. (NYSE:SXC) Shares Shorted: Short Interest Down 34.8% in November - MarketBeat"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為力拓、SunCoke Energy、塔塔鋼鐵相關動態：「Binding offers land for Rio Tinto’s $7b power assets; Bla...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Binding offers land for Rio Tinto’s $7b power assets; Blackstone out - AFR",
+        "level": "green"
+      },
+      {
+        "text": "SunCoke Energy Inc (S01.SG) Seasonal returns chart - Yahoo Finance UK",
+        "level": "green"
+      },
+      {
+        "text": "焦煤與廢鋼話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

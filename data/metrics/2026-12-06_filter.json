@@ -1,0 +1,16 @@
+{
+  "total_raw": 545,
+  "dup_title": 355,
+  "no_date": 0,
+  "too_old": 140,
+  "gate1_fail": 15,
+  "gate2_fail": 21,
+  "passed": 14,
+  "gate2_samples": [
+    "Rio Tinto smelter decarbonisation advances with 1.1 GW solar farm’s CIS tender success - pv magazine",
+    "Rio Tinto Group (LSE:RIO) Rises After Boron Sale Report As Undervalued Case Returns - Yahoo Finance",
+    "JP Morgan upgrades Rio Tinto as miners offer value after 30% correction - Yahoo Finance",
+    "Should Value Investors Buy SunCoke Energy (SXC) Stock? - Yahoo Finance",
+    "SunCoke Energy, Inc. (NYSE:SXC) Shares Shorted: Short Interest Down 34.8% in November - MarketBeat"
+  ]
+}
