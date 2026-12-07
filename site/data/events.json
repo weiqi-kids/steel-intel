@@ -1,5 +1,783 @@
 [
   {
+    "id": "vale-2026-12-07-001",
+    "date": "2026-12-07",
+    "companies": [
+      "vale"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Vale: Building A Copper Powerhouse While Iron Ore Funds The Journey (NYSE:VALE) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1VBUTNsTGZielVLMTExYU5rOEItRWdPMkJSYzBsck5GdjdVbjFIYW0tWkdzN3djVV94ZE92a2tVWlRaVXBiNEczVDBYQWRGV3o3S2tPNWxkNmpOVE9MRG1vdmhzQy1vdEpxYV9GZ2",
+    "sources": [
+      {
+        "name": "vale",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1VBUTNsTGZielVLMTExYU5rOEItRWdPMkJSYzBsck5GdjdVbjFIYW0tWkdzN3djVV94ZE92a2tVWlRaVXBiNEczVDBYQWRGV3o3S2tPNWxkNmpOVE9MRG1vdmhzQy1vdEpxYV9GZ29TeXRsMmtXQk40M2Y2YXg0Ry1UdHlaaTh4UnFxQUE1Ry05MjVQTUs5MTZGcUduXzY4WUZB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-002",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: Iron ore output outlook and 2032 EBITDA target - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjBWRi1SX2dmcEVna2VwVm44U2tYQXQyaUdyd0xENFlYVENmQWJvbThyTE5kalZRalEtUWJpZDRNYUhhVTg2RUg3Q2JRWmFXWENieFNmR3FTZDAtQ1VCRVhKS1NDOFFFSWlqUmtWQV",
+    "sources": [
+      {
+        "name": "vale",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjBWRi1SX2dmcEVna2VwVm44U2tYQXQyaUdyd0xENFlYVENmQWJvbThyTE5kalZRalEtUWJpZDRNYUhhVTg2RUg3Q2JRWmFXWENieFNmR3FTZDAtQ1VCRVhKS1NDOFFFSWlqUmtWQVUxNDlzclhNT01nM25HM25CRjJoRm5id2R5WVlicDE5MFZGaEoxWXJGWGhUbThhRzVWcTVuVlpBV2hQX2hoSHBaWm9MNUxjaXFvZFc5QlV3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rio_tinto-2026-12-07-003",
+    "date": "2026-12-07",
+    "companies": [
+      "rio_tinto"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara - Mining.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXN5VTBBS0hkNDdOUy1SQVl0WnJpeV9rRnZNMjAxRHpTWmtYNERQZndJaFdVSFNidkJfbHhEN3F3MkNTZGtWWk9iMHJwN2otcXBiV3QwVFIta3lRcV9CWDlkZ2dBVGJkSzE4U2hWOH",
+    "sources": [
+      {
+        "name": "rio_tinto",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXN5VTBBS0hkNDdOUy1SQVl0WnJpeV9rRnZNMjAxRHpTWmtYNERQZndJaFdVSFNidkJfbHhEN3F3MkNTZGtWWk9iMHJwN2otcXBiV3QwVFIta3lRcV9CWDlkZ2dBVGJkSzE4U2hWOHFNdjZEVlFCZXdqWWlDSThNaHB6ZTV0eFIxRTN2NlU4dnBHV1dUV3NR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rio_tinto-2026-12-07-004",
+    "date": "2026-12-07",
+    "companies": [
+      "rio_tinto"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara - Canadian Mining Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWc4eGFrWTR6RDhFSzhIMlRqSTl2dlp4ai1WNEdTdmdkRzV6LS05VW5maGpvOWpQSTlkNlJBVG1sZlJuc3BGQnpBODFYNkpVQXhpNWRKWHQ5S1ljWjBhRUFvSXUxQVFTX1Y0QmRUNC",
+    "sources": [
+      {
+        "name": "rio_tinto",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWc4eGFrWTR6RDhFSzhIMlRqSTl2dlp4ai1WNEdTdmdkRzV6LS05VW5maGpvOWpQSTlkNlJBVG1sZlJuc3BGQnpBODFYNkpVQXhpNWRKWHQ5S1ljWjBhRUFvSXUxQVFTX1Y0QmRUNC1pWDBwZUsxNkhhYld5d2lMSTNMWU9DV052dV9SNnJrOVI5ckFBVUp5Z29UNjNFdkFWN2UzeElJYmI3aW43Um5FRjJR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rio_tinto-2026-12-07-005",
+    "date": "2026-12-07",
+    "companies": [
+      "rio_tinto"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Rio Tinto links Gladstone aluminium operations to 1.1 GW solar project under long-term renewable energy deal - AL Circle",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYTctMFV3Ti0zNjA0Y0dCdlpnTElfYURsU09iU1hjc0otSWJ6b1BqczlzM3pGa0ZYdEZ2RzI4OGF0bENZTTUzd25PXzBIQTZTYU5WU29ybFlzM0tGYkxDN0cxQXVUaWV4OXFubFBSVE",
+    "sources": [
+      {
+        "name": "rio_tinto",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYTctMFV3Ti0zNjA0Y0dCdlpnTElfYURsU09iU1hjc0otSWJ6b1BqczlzM3pGa0ZYdEZ2RzI4OGF0bENZTTUzd25PXzBIQTZTYU5WU29ybFlzM0tGYkxDN0cxQXVUaWV4OXFubFBSVEJOYlN2Nk1YNDk1Z2FFUkRxTUY5WXlFNndOWFpsbEFIbmVaLTdkaVQyYXhzNkluVEtEcHhMS21aTFRfdS1JRGNqSmZEanNfdVk0ejFjVDB2Zk9aaEpfUzhib2RwN3RaUlVhWVpBV2JzMFVLalA5WVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rio_tinto-2026-12-07-006",
+    "date": "2026-12-07",
+    "companies": [
+      "rio_tinto"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Rio Tinto inks 25-year solar power deal for Gladstone aluminum operations - Yieh Corp.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFF2XzBRS1JOUURyWGFTNUh2cVZ5cVhRUnVXLXdwaVU0X2R3cl9sTzVjd29kOUdtRUdDRjRIUENDV25hRmxsR29EenJJSmV5b1lWTjhaZVJ4NVRjNjdBVW9sVDVuWlVyZzdrWTBjQm",
+    "sources": [
+      {
+        "name": "rio_tinto",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFF2XzBRS1JOUURyWGFTNUh2cVZ5cVhRUnVXLXdwaVU0X2R3cl9sTzVjd29kOUdtRUdDRjRIUENDV25hRmxsR29EenJJSmV5b1lWTjhaZVJ4NVRjNjdBVW9sVDVuWlVyZzdrWTBjQmlJRkk1UTlSejgyZDByTWRaLUVna0NvNk1VdjN1WjBWTHZtSkpsRGlrdXJlTnVPMC1WenNDT293dnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "fortescue-2026-12-07-007",
+    "date": "2026-12-07",
+    "companies": [
+      "fortescue"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Fortescue (ASX:FMG): What Do Pilbara Shipments, C1 Costs and Iron Bridge Ramp-Up Show? - Kalkine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0dtSnBwQjhDN0VNUWJaQWhMTlg3TDdlTzQyMi1VWlZhbWQ4N0JISGFmOC14Mkc2VTBRazZWNFpBY1FjODJoa21rc0I1WVRIa3piRURKRWZCelh3MXZMRFZ0eDAtMkdxblc4U0wtUU",
+    "sources": [
+      {
+        "name": "fortescue",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0dtSnBwQjhDN0VNUWJaQWhMTlg3TDdlTzQyMi1VWlZhbWQ4N0JISGFmOC14Mkc2VTBRazZWNFpBY1FjODJoa21rc0I1WVRIa3piRURKRWZCelh3MXZMRFZ0eDAtMkdxblc4U0wtUUR2b25zMTBTRmxEa1o1TWJpTE1CX0FwQWJ6dEk1SmJmTUdEVEFkaWpPZEx5ZWpPd3g4UGJaOUREckczdk9lSElkN3d5Sldrdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cmc-2026-12-07-008",
+    "date": "2026-12-07",
+    "companies": [
+      "cmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Commercial Metals Company (CMC) Stock Chart - Stock Titan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GZ0pEbWdCZ3JXWU8xNzBsUHRvajBtZWktWTdfQ0lqX2U5QjFsOS1QZTRyYUh0MG5VSVk0YzRTV1RuLTlrN0cwSnBZYldndXc?oc=5\" target=\"_blank\">Commercial Metals Co",
+    "sources": [
+      {
+        "name": "cmc",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GZ0pEbWdCZ3JXWU8xNzBsUHRvajBtZWktWTdfQ0lqX2U5QjFsOS1QZTRyYUh0MG5VSVk0YzRTV1RuLTlrN0cwSnBZYldndXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "arcelormittal-2026-12-07-009",
+    "date": "2026-12-07",
+    "companies": [
+      "arcelormittal"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "ArcelorMittal S.A. Announces Designated Person Notification on 7 December 2026 - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQjIzcVJZU0VNRWhLR2ZrZUFJMElLdVR6ZURQRHFSbWVPREZmRnd6bUk0cUJYT193Z2VJS2RBTGRrZU9ZUmI2UnQ1bmJ5aDhudFJGdjVnRXFYQ2lIOFZ2THE4U2RNTml5UlNQVlN4Yj",
+    "sources": [
+      {
+        "name": "arcelormittal",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQjIzcVJZU0VNRWhLR2ZrZUFJMElLdVR6ZURQRHFSbWVPREZmRnd6bUk0cUJYT193Z2VJS2RBTGRrZU9ZUmI2UnQ1bmJ5aDhudFJGdjVnRXFYQ2lIOFZ2THE4U2RNTml5UlNQVlN4YjdhbkRWaVRyV3pxUHVLX0l4ME9IR19LRjJHQVdoRVFRNFhfaVlPbTFxcm5fQkR1anRIenI3ZnhOaGM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "arcelormittal-2026-12-07-010",
+    "date": "2026-12-07",
+    "companies": [
+      "arcelormittal"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "The ANC pushes state bank to take control of ArcelorMittal's struggling local affiliate - Africa Confidential",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQblkweVVzR2N6bFlXczJHR3REdDUwb2piQzJfM2NjYnc2TmQxQVVLajVlQnBVdVBReXhSeUlqZWZpenRqZGM4NDdSSk9WUy16OG1VTExtTXNpdU1lSU5SeFViYk9aVjRKc2kxRkVGY1",
+    "sources": [
+      {
+        "name": "arcelormittal",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQblkweVVzR2N6bFlXczJHR3REdDUwb2piQzJfM2NjYnc2TmQxQVVLajVlQnBVdVBReXhSeUlqZWZpenRqZGM4NDdSSk9WUy16OG1VTExtTXNpdU1lSU5SeFViYk9aVjRKc2kxRkVGY1p0NEZYcEg1UzhVYUFPR1V4ajAxZ2pXZENWREJGbU41LVhiV2Naa0dORTRrMmFvZl9HUldfRGJsR1FKUnBDbkdZb1M1aHhtbjFPR2Z0UGZjcVAxSHdyam80dW9OLWJQbmU2cTdyd0J3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nippon_steel-2026-12-07-011",
+    "date": "2026-12-07",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nippon Steel Trading lifts Sansui Iron Works stake to 15% - Dealroom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFVZVJmdjVYSjFacHRHMHphNzROOTlMUi1WZUlTTjNzQzNwcDJvRFYzQ2ZSZ3g1RlE3RzBPYXlvNGtwVW1mUU5nQnAxSXZoVGRVNmNNYXc0U3lndnlwam91RFZ1Mk5mbm5sQWhLdT",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFVZVJmdjVYSjFacHRHMHphNzROOTlMUi1WZUlTTjNzQzNwcDJvRFYzQ2ZSZ3g1RlE3RzBPYXlvNGtwVW1mUU5nQnAxSXZoVGRVNmNNYXc0U3lndnlwam91RFZ1Mk5mbm5sQWhLdTFqUElqc0dzSHg4cEMxWURtTFhuT3AwWDhaMXU0eFE3ZngySEJj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nippon_steel-2026-12-07-012",
+    "date": "2026-12-07",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nippon Steel Trading backs Vietnam energy-steel maker SRE - Dealroom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVBtamh3NW1HUU1OY0dRX28yWkhVYk1OeThtODNSdS1GMFRLOWdSNWlQMUF3NU03Nmx6OTNPcjQ2Tm9aQmZVVnRkVFExVU9jU1h2Ukw3Z1hSd0JFQ0s5TGlSNHE0N2ZUM2JVelNjUH",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVBtamh3NW1HUU1OY0dRX28yWkhVYk1OeThtODNSdS1GMFRLOWdSNWlQMUF3NU03Nmx6OTNPcjQ2Tm9aQmZVVnRkVFExVU9jU1h2Ukw3Z1hSd0JFQ0s5TGlSNHE0N2ZUM2JVelNjUHhjZmJ4S2RKcDFQVkF4dUlJcmVzS3lUNWM5Z0RQbnRxemNtZTN3ZEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "posco-2026-12-07-013",
+    "date": "2026-12-07",
+    "companies": [
+      "posco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "POSCO Chairman Search Committee Set to Begin Work ... Chang In-hwa's Three-Year Business Restructuring Results in Focus - 파이낸셜뉴스",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RazFIY3otUnhnYmF3eVVybVVKTkZacFdycmJXanVRLTV1d2hsOGhPSE1Rdk9SM2p3V0ZUQTY4TVZDZ1lMeE9BMktBbUpjSWhiOHZOSnVzUUo?oc=5\" target=\"_blank\">POSCO Ch",
+    "sources": [
+      {
+        "name": "posco",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RazFIY3otUnhnYmF3eVVybVVKTkZacFdycmJXanVRLTV1d2hsOGhPSE1Rdk9SM2p3V0ZUQTY4TVZDZ1lMeE9BMktBbUpjSWhiOHZOSnVzUUo?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tata_steel-2026-12-07-014",
+    "date": "2026-12-07",
+    "companies": [
+      "tata_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tata Sons IPO: Report reveals Tata Steel, Tata Motors, Tata Power among group firms that could cash in on listing - Livemint",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd2RzNVJfS2taSm5PZ3ZlSnBxYVktRVdJUUROcVJoZi1VZG4xcE5ZbU8wQVdmTThORWt5b0p1eHdUeHB6cWNkeEtmWjljTk8tdGh4T2h4am9PUXFfTW9OTS1UekZ4bVk1MFNJR2paNU",
+    "sources": [
+      {
+        "name": "tata_steel",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd2RzNVJfS2taSm5PZ3ZlSnBxYVktRVdJUUROcVJoZi1VZG4xcE5ZbU8wQVdmTThORWt5b0p1eHdUeHB6cWNkeEtmWjljTk8tdGh4T2h4am9PUXFfTW9OTS1UekZ4bVk1MFNJR2paNUl6SFJUZWF0cGJVd3JkVkUyWFd3MFN3UkNBV0tzT2otNVNaamtWTmlyQk9haWtnWjNvY2tTTkhGdFl4SERpTnVkczVGamhIZ0tGUmVaejRkRzM2WDh6dHRZYUdLTHJhWGYtU1FmUDRPbC1CV3ZhaXVmQk9lQ1dlNUVSTG5CUlhQcmhHTkUxNFHSAfsBQVVfeXFMTnNMLV91Sk1yQnFTYWpFQW9ZQW9MS3dPQnV3cFRYbFVwSGl2Wm0zei1VcnZkc0pfejAzTzM4OWRwUzVXamk4OHpmTDNXWnFSUC1ubldDdFEzQ3lNYzl1VDV6Mzc3YXBXOFU0VXpTTDZLb0daLUNiY0hQZWNYV3FfSldTTjJrd2NWdExZU1hlY19ONm5lclptdmRucW5mOEhKbzRDam9hcDZRSEhqTnotZS1ldk82UldZekhKMVMxM3Q3cHE1aWdUZGs0eHNqWlF0clhNRno0Mzk5VnpHekFHUTRmN3I3NkNtUVpEWXBVb21DLUd0SGRrZUxkWTA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tata_steel-2026-12-07-015",
+    "date": "2026-12-07",
+    "companies": [
+      "tata_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin - Kotak Neo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2t5QUwtLUl4NE5DZ1hTUFFWOTVPLTBDczdSbTV4NVZvQ0pXVXF3TS1IcVJFZWNZdUpzYW5tZVZSVUxBbHBpbmc2YlBGam00NkJBMThBbFlWNURWbHotMmlGdzhkVExhR2FQdmVKej",
+    "sources": [
+      {
+        "name": "tata_steel",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2t5QUwtLUl4NE5DZ1hTUFFWOTVPLTBDczdSbTV4NVZvQ0pXVXF3TS1IcVJFZWNZdUpzYW5tZVZSVUxBbHBpbmc2YlBGam00NkJBMThBbFlWNURWbHotMmlGdzhkVExhR2FQdmVKejMwaWd3cGk1TkkwZmhEV0dod25mMTYwRmdWbEJvVFBiS0I3Sm9fSTNXQkhOakhYT1JmNkhyWnpBNUNMd3ZVNVpSSFFsb2VBU25CdVVzaWdXWWMxbW9PNldaenBOUmpuY1hIREI1bGZR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tata_steel-2026-12-07-016",
+    "date": "2026-12-07",
+    "companies": [
+      "tata_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nomura remains positive on steel stocks, keeps ‘Buy’ on Tata Steel, JSW - FlipItMoney",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0xGcDhKZkc4MzY0Uy1Ebl9LZDdfWThrd3UwY0UzMnlKd19XZ29FTGgzaE1iekw5RGxFMkRCQkx5NExoZGlTYS1WRjB5dnBYSW1DdVcwMUJMZVF1bW1wbjAzYnM4bEM1Qnpod1dVWT",
+    "sources": [
+      {
+        "name": "tata_steel",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0xGcDhKZkc4MzY0Uy1Ebl9LZDdfWThrd3UwY0UzMnlKd19XZ29FTGgzaE1iekw5RGxFMkRCQkx5NExoZGlTYS1WRjB5dnBYSW1DdVcwMUJMZVF1bW1wbjAzYnM4bEM1Qnpod1dVWTZON3NNb3JpUjMxdlNnYXFJT19DLS1OWVVCdjRRcndnQkNWYkZOWnBpdVdR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tata_steel-2026-12-07-017",
+    "date": "2026-12-07",
+    "companies": [
+      "tata_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kartik and Lili lead Indian challenge at Tata Steel World 25K Kolkata - The Hindu",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNSnFBZDFyeXkxODZlS1VMVm9PNWZNcmhEMFlpZHJoMXNSb0hGemwzTVlHVWRIMlFwODUxUUZKem02S0dFSWwyZnk4RExXZjdCZTVNamtGZXoyRmxoQ3dfMFNreU91a096LTFLTmgwTH",
+    "sources": [
+      {
+        "name": "tata_steel",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSnFBZDFyeXkxODZlS1VMVm9PNWZNcmhEMFlpZHJoMXNSb0hGemwzTVlHVWRIMlFwODUxUUZKem02S0dFSWwyZnk4RExXZjdCZTVNamtGZXoyRmxoQ3dfMFNreU91a096LTFLTmgwTHpyWnlQM1ZkTnhzb01Vcjg1cHRabUlCSzhfNzhWamVJZjYtUXk3XzFRLVVXWFhZdWRkNWdMbkUtcDhFalFpV0k5OEJVb1cya0ZDUWxhbdIBwwFBVV95cUxQaFBzaGY1VDVHcFFtTEQ2Z3NOYlAwWWVVdFpLTUJjOGpaY1lfN0Jfa0QtTk9UMjJZRDBoTUJhMzMtRXAzWjFUMmxwa3Fvb3RQZEJTc1FnTUd2WndrcmJqX0xvVnpseEluWmc4bG43QVVGUlhIdUZyNEZnaFV1dE1LVkoxZGdhMktUTzF4T3BHTFY5Rnc4S1I3c3lha2pxSEdkSXZWWE42TlBabUVfSHluX2F6TFI4SFhudk8tWXZLbWxXRGM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "steel_dynamics-2026-12-07-018",
+    "date": "2026-12-07",
+    "companies": [
+      "steel_dynamics",
+      "nucor",
+      "cleveland_cliffs"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Zacks Industry Outlook Highlights Nucor, Steel Dynamics and Cleveland-Cliffs - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxONEFwY1RFcjRlMEROVDZGc2NkOGJ0eUp0UDhUWUZhMHliVzBXNnNOTG8tNnFTcWN3RzJIZlVRNmx6aUF5SEpSTS1VRDB1ZFZCYUVuWFFycjZZdlFrUTd6ZDdiWmx4RDgzMHd6cklMSU",
+    "sources": [
+      {
+        "name": "nucor",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONEFwY1RFcjRlMEROVDZGc2NkOGJ0eUp0UDhUWUZhMHliVzBXNnNOTG8tNnFTcWN3RzJIZlVRNmx6aUF5SEpSTS1VRDB1ZFZCYUVuWFFycjZZdlFrUTd6ZDdiWmx4RDgzMHd6cklMSUd1alEtMThDc2k2NHVLdUJoY0ZwSU1KT2UwUUNwb0loSXIxOHNodFJFQUVJMHF1SWRFLVZtR1B0VGRfTE5pdjk1dHRkOGZuODQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nucor-2026-12-07-019",
+    "date": "2026-12-07",
+    "companies": [
+      "nucor"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Could Steel Pricing Explain the 4.28% Friday Rise at Nucor (NYSE:NUE) After Its 120.71% EPS Rebound? - kalkine.ca",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjluVWFQRlBXQVNzeHRjbmIzTGppemdlb2VfQjJ5S3FiTzg3bW5Wb054d19PTmhzdm96MjBUakpyeHU0Y3lwdTlxR2FZMmZ4M1YzMDg3aE9fN1JUdXJoS0VBSUo2cXJpV3VaNVgxRG",
+    "sources": [
+      {
+        "name": "nucor",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjluVWFQRlBXQVNzeHRjbmIzTGppemdlb2VfQjJ5S3FiTzg3bW5Wb054d19PTmhzdm96MjBUakpyeHU0Y3lwdTlxR2FZMmZ4M1YzMDg3aE9fN1JUdXJoS0VBSUo2cXJpV3VaNVgxRG1YNUdQemJDcTNrc3Q0UnQybzZRMTZvQ3ROR3dsNW05RC1JbHJrdDByVnllSVhBQWU5VTlQZzZLQ1lxbFBiMGtWbElrUWg2dk5ZUmxmRGFpT2ExT0U0LUxV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nucor-2026-12-07-020",
+    "date": "2026-12-07",
+    "companies": [
+      "nucor"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nucor (NYSE:NUE) Moves Into New Production Phase As Steel Facilities Launch - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVM3R3B0VThqYWNWTGFXWjcwNVlCVXZPUG9DZlRQUU1nQmU4UkJoQzNwSFdYekczM2JZb2x3R1NmQ21HVEJ0bG9tUXpCUHlMc2RmVUFoYUxCTFllanZxUEJKdTlnNnNZaTZCeDZ1ZT",
+    "sources": [
+      {
+        "name": "nucor",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVM3R3B0VThqYWNWTGFXWjcwNVlCVXZPUG9DZlRQUU1nQmU4UkJoQzNwSFdYekczM2JZb2x3R1NmQ21HVEJ0bG9tUXpCUHlMc2RmVUFoYUxCTFllanZxUEJKdTlnNnNZaTZCeDZ1ZTZBUk5rMk9JY3gyN0hQcloyYjQtWDJObmtKV0Z4M0hmYWVVbDhkbGc1TGRiOFJrWXgzX0R4WERHMjhBTll4OWpjRUdLc0pwMWNBRDVocUFGM2FIUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-021",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US steel industry calls on House to preserve China Select Committee - Steel Market Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXRlalZtRVdUb1VQUG1DV0duOE5pM1AyOXJtOVZjYkxmZnMxemVRd2VrcnotZm5LOHFwdGNVSzR2SENsd1dKQVp2cGNMc0N4QjEzY0syRTNkOVFpZ2lGWnVJUXZBMndaY3hUYlFzeE",
+    "sources": [
+      {
+        "name": "us_steel",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXRlalZtRVdUb1VQUG1DV0duOE5pM1AyOXJtOVZjYkxmZnMxemVRd2VrcnotZm5LOHFwdGNVSzR2SENsd1dKQVp2cGNMc0N4QjEzY0syRTNkOVFpZ2lGWnVJUXZBMndaY3hUYlFzeEgzMGJ0RDZqNlZ6WXlqX3RDZHozOXhabEtocDk1aXAzdnFUcFNTOWQ5VVNBdUE1TG9zOHduX0lIbXpIem5qVW5UdmxObw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-022",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US steel groups urge House leadership to retain China Select Committee - Yieh Corp.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWI3MVpsdGhWTnhGTmRxWXFZODJDWWF0bWota3lzUXM4Vmsza3FBUWpqUFdyRXpFS0xDTFk2Y0RubGx6Nkk0ZHliWk9odkFMS1FsR1ZoMFJTVDl6dkJSamdKM2MwaTZJRXdjRkpQSW",
+    "sources": [
+      {
+        "name": "us_steel",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWI3MVpsdGhWTnhGTmRxWXFZODJDWWF0bWota3lzUXM4Vmsza3FBUWpqUFdyRXpFS0xDTFk2Y0RubGx6Nkk0ZHliWk9odkFMS1FsR1ZoMFJTVDl6dkJSamdKM2MwaTZJRXdjRkpQSWVlblBBYzlRMU9PZHhlMC11SVFvMG40MUdYVGN0WTNqRS1Na09qVGZUeDJDSnJpY1BHS2d0OQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-023",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US Ferro vanadium Market Maintains Price Stability in November Amid Cautious Steel-Sector Buying - ChemAnalyst",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNOExXY29OM19xN0ZQS2ZEbmc0RkFFTE9jSGNKcm11a2pwVnFDb0U5ZmZGcm1mcnBsd1ZoT2JTeXVmeFZ1d29NZUdVLTRCbFlnak1TNG5zTFF0X0VGUGlFSWZ3a0ZqbnBmMzAyUEV3Uz",
+    "sources": [
+      {
+        "name": "us_steel",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOExXY29OM19xN0ZQS2ZEbmc0RkFFTE9jSGNKcm11a2pwVnFDb0U5ZmZGcm1mcnBsd1ZoT2JTeXVmeFZ1d29NZUdVLTRCbFlnak1TNG5zTFF0X0VGUGlFSWZ3a0ZqbnBmMzAyUEV3UzVjRlhrWVlCOHVQckFmbzc1VF9QVVktLUdHS3V5X09vVnRKOTVqaVJBQlM1bVBxZFJ2b3RfTGJDejNiLUE2eXhRVUYzcFQ4Sjh3QVRFUnBB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-024",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ontario judge leaves Algoma Steel pellet decision to Pennsylvania court - SooToday.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGw4T3RxUUo3UDJ2M1N4OURkM3ZlZmVfNC1lZU55enZMeG9rQ0pjZkZPX2h4N0hoalR1aXZNdm15Z0pGc01nUmxLaTF4czN3djUwRl9ndGdQQWNheE1jSWhTU3lKZFRRU0w3QVVlSl",
+    "sources": [
+      {
+        "name": "us_steel",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGw4T3RxUUo3UDJ2M1N4OURkM3ZlZmVfNC1lZU55enZMeG9rQ0pjZkZPX2h4N0hoalR1aXZNdm15Z0pGc01nUmxLaTF4czN3djUwRl9ndGdQQWNheE1jSWhTU3lKZFRRU0w3QVVlSllLVWtlN08wa0ZxckZjUkx4R25vNmZOb3c2UXJlX2JnaFVPaTRnNG0yZ29FNmFsMXlVU2lTZnZWcGlZRzZUN3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-025",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BlueScope Steel (ASX:BSL): US Steel Spreads Reshape the FY27 Earnings Outlook - Kalkine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmNZVW90OEZOMzgzUFNGcmpVNmRTZFRPbzhhanBXdkYzN1lLVHJ6M3NtYUhVdDdUR203REdjUEpxRmtPT0l5cGFJX2gxVjNkUkx5Nk56OXRTejJySzJzcnJ4N0RxTTFkNWdVODM0UH",
+    "sources": [
+      {
+        "name": "us_steel",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmNZVW90OEZOMzgzUFNGcmpVNmRTZFRPbzhhanBXdkYzN1lLVHJ6M3NtYUhVdDdUR203REdjUEpxRmtPT0l5cGFJX2gxVjNkUkx5Nk56OXRTejJySzJzcnJ4N0RxTTFkNWdVODM0UHNRMnkzb3JqWEQ0TGNqNk5QVWtBYmFRY1pxdGlnR0F2d3Y4SUtNa0EyUmdGVFY4Y0dfdHZXcEVMODFZY2lQdU5FejVsUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "feng_hsin-2026-12-07-026",
+    "date": "2026-12-07",
+    "companies": [
+      "feng_hsin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Feng Hsin Steel Says November Revenue Up 27.88% Y/Y - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWhkTm0yYXZQelJFWXhsU0g0VDJSX1JvYUVmS0ZqV2Vfc3Fsd3lGMzVyODN6bFBSSS0xSmxwbmRvckZjN2M0T28zS0hXOGl0SWxidGZtUHJWbmZDWEdhNzNrdWcxakdrSFdmNm9XTV",
+    "sources": [
+      {
+        "name": "feng_hsin",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWhkTm0yYXZQelJFWXhsU0g0VDJSX1JvYUVmS0ZqV2Vfc3Fsd3lGMzVyODN6bFBSSS0xSmxwbmRvckZjN2M0T28zS0hXOGl0SWxidGZtUHJWbmZDWEdhNzNrdWcxakdrSFdmNm9XTVlpZ24yTms2SEJvNXl6d0JXbi1mTzFvaElRNmM5bjlpaFBWazU3ZnREaG5ZNnpzcHh5RG15TkoxWmd1cHJBYW1sODVnbUpTNkIya3JqeQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-027",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "steel_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan's Feng Hsin keeps rebar, scrap, section steel prices unchanged this week - Yieh Corp.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHktc1ZpSzcxSzkwOGJqUm9rOEd3dWI1TjZ2aVpPZlczX2FmTFNUYnpKb2FmLUlyMzhmSjFaTlF6YkZGWUxaZG0yVGxXZnNESWZGMV9TbWpHNlZTNzhwNFJxOXhzMGJGdGpsYTdHM0",
+    "sources": [
+      {
+        "name": "feng_hsin",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHktc1ZpSzcxSzkwOGJqUm9rOEd3dWI1TjZ2aVpPZlczX2FmTFNUYnpKb2FmLUlyMzhmSjFaTlF6YkZGWUxaZG0yVGxXZnNESWZGMV9TbWpHNlZTNzhwNFJxOXhzMGJGdGpsYTdHM010TGY5c0FKVDFBQ3Rfa19Td2htckFvYWw0RmpZNW1RYURlV2NKcTB0cFJaUk91YWF6R2w0TkJaYzBfTkxTUEhaS0dB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai_steel-2026-12-07-028",
+    "date": "2026-12-07",
+    "companies": [
+      "hyundai_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hyundai Steel promotes steel recycling through adult experience program - 헤럴드경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UclRRd2VPbnpGYVpVTmxxMGhVV2YwRDVpU1hTR3FfaXQ5QVZIcjFNMUx6aFc1ZU1wbXppdUJWb01MdGxEOHk4eFlMaUtGeTZ2ZS1Obm5B?oc=5\" target=\"_blank\">Hyundai Ste",
+    "sources": [
+      {
+        "name": "hyundai_steel",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UclRRd2VPbnpGYVpVTmxxMGhVV2YwRDVpU1hTR3FfaXQ5QVZIcjFNMUx6aFc1ZU1wbXppdUJWb01MdGxEOHk4eFlMaUtGeTZ2ZS1Obm5B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-029",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CSP HRC rises to $1,365/ton | Zinc Down | Construction Spending +1.7% | ISM PMI 55.4",
+    "summary": "<p>What car buyers are paying, where builders are spending, and how Zinc stocks moved.</p>\n<p>The post <a href=\"https://steelindustry.news/csp-hrc-rises-to-1365-ton-zinc-down-construction-spending-1-7",
+    "sources": [
+      {
+        "name": "steel_industry_news",
+        "url": "https://steelindustry.news/csp-hrc-rises-to-1365-ton-zinc-down-construction-spending-1-7-ism-pmi-55-4/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-030",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TK Accelis and Thyssenkrupp Steel Europe discuss setting up a joint venture",
+    "summary": "<p>German materials trader TK Accelis is in talks with Thyssenkrupp Steel Europe on setting up a joint venture for its steel and aluminium processing business in Europe, TK Accelis CEO Ilse Henne said",
+    "sources": [
+      {
+        "name": "gmk_center",
+        "url": "https://gmk.center/en/news/tk-accelis-and-thyssenkrupp-steel-europe-discuss-setting-up-a-joint-venture/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-031",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "steel_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "European distributors brace for steel price increases in early 2027",
+    "summary": "<p>European steel distributors maintain expectations of price increases in the near term despite weakening business activity forecasts. This is according to the results of the November survey conducte",
+    "sources": [
+      {
+        "name": "gmk_center",
+        "url": "https://gmk.center/en/news/european-distributors-brace-for-steel-price-increases-in-early-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-032",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "India increased steel consumption by 7.6% y/y in April-November",
+    "summary": "<p>Finished steel consumption in India in the eight months of fiscal year 2026/2027 (April-November) increased by 7.6% y/y, to 113.4 million tonnes. This was reported by The Economic Times, citing dat",
+    "sources": [
+      {
+        "name": "gmk_center",
+        "url": "https://gmk.center/en/news/india-increased-steel-consumption-by-7-6-y-y-in-april-november/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vale-2026-12-07-033",
+    "date": "2026-12-07",
+    "companies": [
+      "vale"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Vale bets on ore quality and logistics flexibility",
+    "summary": "<p>The global iron ore market is increasingly divided into premium raw materials that improve the efficiency of steel plants and materials that create additional costs for steelmakers. This is stated ",
+    "sources": [
+      {
+        "name": "gmk_center",
+        "url": "https://gmk.center/en/news/vale-bets-on-ore-quality-and-logistics-flexibility/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-034",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Feralpi Group suspends production during peak electricity price hours",
+    "summary": "<p>Italian rebar producer Feralpi Group is optimising its production processes by suspending operations at its plants during the hours of the highest electricity prices. This was announced by the comp",
+    "sources": [
+      {
+        "name": "gmk_center",
+        "url": "https://gmk.center/en/news/feralpi-group-suspends-production-during-peak-electricity-price-hours/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-035",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mercedes-Benz intends to keep all its plants in Germany",
+    "summary": "<p>Automaker Mercedes-Benz has reached an agreement with trade unions on a cost-cutting programme and further investment in Germany. This is stated in a joint statement by the company, the works counc",
+    "sources": [
+      {
+        "name": "gmk_center",
+        "url": "https://gmk.center/en/news/mercedes-benz-intends-to-keep-all-its-plants-in-germany/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-036",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Al Jouf Cement signs agreement to explore Syrian production project",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/handshake.jpg\" /></p><p><strong>Saudi Arabia:</strong> Al Jouf Cement has signed a memorandum of understanding with the Syrian Sovereign Fund, rep",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21579-al-jouf-cement-signs-agreement-to-explore-syrian-production-project",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-037",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports - Shanghai Metals Market",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNS1BLWIwYk9pWlBaVk1RMndGM3dPdEVNWUtlYUZpVnJ1NTJjcE9zbWdPbzhtdXlzVG9jYTZKX3QtU3lZcVVmUDVROVF1dVJhM2tXajRGT0N6VDdCTFF3cWNlZTFkTGxUTWY3VFExMz",
+    "sources": [
+      {
+        "name": "google_steel_industry",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNS1BLWIwYk9pWlBaVk1RMndGM3dPdEVNWUtlYUZpVnJ1NTJjcE9zbWdPbzhtdXlzVG9jYTZKX3QtU3lZcVVmUDVROVF1dVJhM2tXajRGT0N6VDdCTFF3cWNlZTFkTGxUTWY3VFExMzRhV1V6dWRVN2pDZzRodU96Mk5PUUlRQ2JnYzBGRHRMNkVRZy1fUURKRDVoMGFZYnI0dUZWcDQ0QmJUaXVBSnNUV0daSWtyWnk4cURpdFRCZGx1S2d2MGdBSGZKWDdaeWVKM0lPZjZCOGJzS0pMdEVUblk4RlpXVE5vT1FWRjNrZFhUZTEy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-038",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SAIL's iron ore sales rise 147% to 3.7 MT in April-November as output grows 13% - PSU Watch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQVG1oVzZoazZuV0huNDEtelFDR1QwcWlhWlJoUzVhaENPczJZY2pEMXhQMURQQ0dxc2x4OVFLbEV4MnlzS1RhbG5IUjRhdkVlbXQ4S2I5QmMzcXlkSkIydXhHMzRfa3ZpN2dBNHQxZU",
+    "sources": [
+      {
+        "name": "google_steel_industry",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVG1oVzZoazZuV0huNDEtelFDR1QwcWlhWlJoUzVhaENPczJZY2pEMXhQMURQQ0dxc2x4OVFLbEV4MnlzS1RhbG5IUjRhdkVlbXQ4S2I5QmMzcXlkSkIydXhHMzRfa3ZpN2dBNHQxZUEzWmdwaE41SHVJOU9mM1YtV3ZqcHJuZDBmYWxURWZCQzBfLXdwR2p0cWJsdG4xYkdIWl9HSklDeUlWa09z0gG6AUFVX3lxTE1BMDd4NDJzR2dMUURLczZYQUdwazZuV3FKLTQ2UWZIakFlNUw3b0V0eWlvcHNjQnRlc2lvRU5RWnUwWEFVMF9RejlEYjE3dXgta1AzazFzSXNyNWNUMGctdk9JSUVmc1N5TGtrcncyOUYydUN5aXRpLWsxLWlZMVBDS0RDWmhnVmdzRE4xdkxhNFpkMXdFalF3QVFoMkpWUEh0VzZBbEZIdnZZNzlsSTM2QmJkeEpwWHh6dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vale-2026-12-07-039",
+    "date": "2026-12-07",
+    "companies": [
+      "vale"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Vale bets on Iron Ore Quality and Logistics to expand Global Competitiveness, says Rogério Nogueira - Cyprus Shipping News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE10RGhiNlVHdVREaEI1Ulg0Z3l6YTJSOXBxVEtIaHVCakRpM2RwdWp4UnVnVUxmdERzQlIyZm9NdXZYcjMzVWNRWW43NVV6bjRzOFNNRGlWUThyd3lZRXc?oc=5\" target=\"_blank\">",
+    "sources": [
+      {
+        "name": "google_steel_industry",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10RGhiNlVHdVREaEI1Ulg0Z3l6YTJSOXBxVEtIaHVCakRpM2RwdWp4UnVnVUxmdERzQlIyZm9NdXZYcjMzVWNRWW43NVV6bjRzOFNNRGlWUThyd3lZRXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-040",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "[SMM Iron Ore] Port restocking caps upside as iron ore stays range-bound - Shanghai Metals Market",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMTZrbW9hNG5hdUhMdHktNnlBa0FDMzdRMXl3TUJscnUxSWhHN1UxblU0dDEtNkJFTkZqNHF5OF9lM29sT0VhamptUl9FOUVfTC1mVVUtNGhtU1FlZS1pUUE4T2k1alZFcC1rSHRVcH",
+    "sources": [
+      {
+        "name": "google_steel_industry",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMTZrbW9hNG5hdUhMdHktNnlBa0FDMzdRMXl3TUJscnUxSWhHN1UxblU0dDEtNkJFTkZqNHF5OF9lM29sT0VhamptUl9FOUVfTC1mVVUtNGhtU1FlZS1pUUE4T2k1alZFcC1rSHRVcHlEeGd1WmpzaDd4WkRqcmdxLWN4UWFZTHIxNzBXTEJURF82R3duSjJBVmVjNm80TVlkQ0lnbFFSQmszU05uZDhYaHdFNXAwMEtRYkV2VTExTk55bHAybV9NUlBjWUxLNG9VUUVGbzFaX1o4aE5TaHE5VFVn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-041",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "India steel index extends decline as rebar correction deepens; HRC offers little resistance - BigMint",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZkc4b21PLWh3UUZ4S0VvdnFiS3ljWnczWWE1b1VreE95SmZSUjdLYVp5ZnlvZ3ZnUzBXcW5HZExtTl9jYkNyNjMwMGVibFRjTnVFODY2NEZ2QkczdFQ3YTc0czl1OFlxMG1uR1U0U1",
+    "sources": [
+      {
+        "name": "google_steel_price",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZkc4b21PLWh3UUZ4S0VvdnFiS3ljWnczWWE1b1VreE95SmZSUjdLYVp5ZnlvZ3ZnUzBXcW5HZExtTl9jYkNyNjMwMGVibFRjTnVFODY2NEZ2QkczdFQ3YTc0czl1OFlxMG1uR1U0U1E1NEhuSktRMXdOSmVEcWQzLU0yNmxzTWhkUnUtMkRuNjRsOTEzb1M5eU9ZZnc4WTlZS29OZ1JZXzg5M01QdEgxdVc0R1pkbG8xbGxsZmFIbUlnQmdfTVdYcnNwLXFIS3R2OVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "rio_tinto-2026-12-06-001",
     "date": "2026-12-06",
     "companies": [
@@ -106,6 +884,27 @@
       {
         "name": "gmk_center",
         "url": "https://gmk.center/en/news/average-hms-1-2-scrap-prices-in-turkey-rose-by-3-t-in-november/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "posco-2026-12-06-007",
+    "date": "2026-12-06",
+    "companies": [
+      "posco",
+      "jfe"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EMSTEEL, Itochu, JFE Steel and POSCO plan joint venture for HBI production - SteelRadar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZW1ueXFodFBuUzRERGozTTRNRHM1aXJWOTdtdWkxMVA5RU5ld2NYM0lteVY4dkkyU1RXWXZudnNmSFdDU3hfVFd0WlQ5VzB6Sm4wWS13ZjRTSEhmMk9ITlNMRFpWN3lNMGVZVXNmTF",
+    "sources": [
+      {
+        "name": "jfe",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZW1ueXFodFBuUzRERGozTTRNRHM1aXJWOTdtdWkxMVA5RU5ld2NYM0lteVY4dkkyU1RXWXZudnNmSFdDU3hfVFd0WlQ5VzB6Sm4wWS13ZjRTSEhmMk9ITlNMRFpWN3lNMGVZVXNmTFVCVUZlUGNOU09ZQ2ZDNkFPWWJHUS1MZ3lLQVZnNVliblNYdjM2MklSQUJwZDRJc2pIdFJ1SzAxcTVXY3lnWXc?oc=5",
         "type": "rss"
       }
     ]
@@ -313,6 +1112,26 @@
       {
         "name": "spring_rain",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSW1ZZHdWSGFmVHQ0bUJpaS1ITHE0LVZqMzFsSmdsSElmUXlnZzkzVFBaU2FvNmVUbFNha2g5YzBPbDBxR2pfdm1vd2htZFBhS3dnb0RPcXVnaE5ISk90TFhYTjhTcDlKTktlOVZreEZYb0RiQWpjVDdIVnhRUE1QbFRhU0t2dGpURW81bDNfOVFBd3J0MmxyUGZBckNMM2NYc3AyZzdn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nippon_steel-2026-12-05-012",
+    "date": "2026-12-05",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nippon Steel Corp (NPS.DU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ub1p0RjZJQXFLQ3EtZExhYkszSWFDclJZeGRzMVVLNm13Y1BiaVBYbmZPVGVjbTBhU2Jjbk1fcEdlSVFHUllmZGpzZmY2SzFtSzdLeTROTy1sdVBYZU9sZWd3NWQ?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ub1p0RjZJQXFLQ3EtZExhYkszSWFDclJZeGRzMVVLNm13Y1BiaVBYbmZPVGVjbTBhU2Jjbk1fcEdlSVFHUllmZGpzZmY2SzFtSzdLeTROTy1sdVBYZU9sZWd3NWQ?oc=5",
         "type": "rss"
       }
     ]
@@ -935,6 +1754,102 @@
       {
         "name": "reliance",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmp3YlE0eHczcXZTZ3JwODY2UkczaXBUa1hjcVoxang0WXBLLXpsSHhRdmEwcVM0NWUySVJVeWdrcW05ZnZXQklta0xnTFh4RV9jOFZzQ29NTHk5M0pCeTBXNl9MMFJ6bW1oc01mLTZPUnVjeWFzcWpabFRHalhUNGZ1UlpxdXhKQ0hqQ0o3LWJUQWw1REtiOU9zS3E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "suncoke-2026-12-04-034",
+    "date": "2026-12-04",
+    "companies": [
+      "suncoke"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Suncoke Energy Stock Price Forecast. Should You Buy SXC? - StockInvest.us",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tRC1lZFgyOXJkNlBMN2RwTzJBbjZqSUlfLUZWcW1ZTXl2dlhCbVQzV3NOcmdLRUVSdGxzdm9PNUU2SGlsS3A0?oc=5\" target=\"_blank\">Suncoke Energy Stock Price Fore",
+    "sources": [
+      {
+        "name": "suncoke",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tRC1lZFgyOXJkNlBMN2RwTzJBbjZqSUlfLUZWcW1ZTXl2dlhCbVQzV3NOcmdLRUVSdGxzdm9PNUU2SGlsS3A0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gerdau-2026-12-04-035",
+    "date": "2026-12-04",
+    "companies": [
+      "gerdau"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Gerdau SA (GDUA.HM) latest press releases and corporate news - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE54UENHZlJrVXVNekpjVTlGbmxFOFhqa0xoYjlJZE9hc2VyNnJqR3M1SFRyaEM3Z1JYVXppYVpVVHVyazl5ZExFU3FvMXBXQ2lXRWlxZ1VtS0hyNlZqYzNqSFpiWVJ3LVJ5Umc?oc=5\" ",
+    "sources": [
+      {
+        "name": "gerdau",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54UENHZlJrVXVNekpjVTlGbmxFOFhqa0xoYjlJZE9hc2VyNnJqR3M1SFRyaEM3Z1JYVXppYVpVVHVyazl5ZExFU3FvMXBXQ2lXRWlxZ1VtS0hyNlZqYzNqSFpiWVJ3LVJ5Umc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gerdau-2026-12-04-036",
+    "date": "2026-12-04",
+    "companies": [
+      "gerdau"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Gerdau SA (GDUA.HM) latest press releases and corporate news – Yahoo Finance - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5lS3g0bkdEejhPenMyTXBjc1QzVkpEeUVnemlyaU12UEhhYzIxb0llUUZCeVI3eTc0T280WEtYRVpVQ1VxclU3cEtveDluR1hGNXhSRnN5Q2VxTUJqRUw2UENuSldTSE85aVE?oc=5\" ",
+    "sources": [
+      {
+        "name": "gerdau",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lS3g0bkdEejhPenMyTXBjc1QzVkpEeUVnemlyaU12UEhhYzIxb0llUUZCeVI3eTc0T280WEtYRVpVQ1VxclU3cEtveDluR1hGNXhSRnN5Q2VxTUJqRUw2UENuSldTSE85aVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "reliance-2026-12-04-037",
+    "date": "2026-12-04",
+    "companies": [
+      "reliance"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "RS - Reliance Inc Latest SEC Filings - Finviz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TjVVXzFnY3dNUWlqV0loeWRPenpjSUE5dlNyRG1hZzdVeWVRTDY0THoxaXhpVnJWRlhSSEdCQ2hWeTdzOU0xR1B5djN6UTV2WWU1V1N1ZzJqLUk?oc=5\" target=\"_blank\">RS -",
+    "sources": [
+      {
+        "name": "reliance",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TjVVXzFnY3dNUWlqV0loeWRPenpjSUE5dlNyRG1hZzdVeWVRTDY0THoxaXhpVnJWRlhSSEdCQ2hWeTdzOU0xR1B5djN6UTV2WWU1V1N1ZzJqLUk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "reliance-2026-12-04-038",
+    "date": "2026-12-04",
+    "companies": [
+      "reliance"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Reliance (NYSE:RS) Stock Forecast & Analyst Predictions - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5kajFmSDBJV2VRQzBYTHc4SUxUbXdiT0h4bW1GVF9lVnNveHZhY3VhQWRmc3JqRjN1d21jQXJ3bVhCNVlHeDNLNlVkd0MzVVdlZnZHTTVxUG1ZOHNScVVoWjNnTkp3U2ZVWTZaVUFleX",
+    "sources": [
+      {
+        "name": "reliance",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kajFmSDBJV2VRQzBYTHc4SUxUbXdiT0h4bW1GVF9lVnNveHZhY3VhQWRmc3JqRjN1d21jQXJ3bVhCNVlHeDNLNlVkd0MzVVdlZnZHTTVxUG1ZOHNScVVoWjNnTkp3U2ZVWTZaVUFleXNIV1U?oc=5",
         "type": "rss"
       }
     ]
@@ -2075,6 +2990,80 @@
       {
         "name": "reliance",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS0J3RTEyYmt3MlJITmlxY20ySHNmVzhkQkl4NVpGWmthM2Y3bU1ieDhROFJCdVdGRnp0bFZ2dDdraVlpbV80VEE4WnRRYTYxb3g0REd3cTVuVTVMcHdyNzRIWi1CM0Q1aGxvc3FFdXY0aUZwcFJsTGkzb3BZTDFiY05pTnYtNHZZcXlPand4YXI3QmtMclctMHdCME5QeDBtX3VPQ1ZIZk01M1RxMGZfUHBkNzd0ek1qVlFuMmxkeWd4Y282STNaYmFULW4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-061",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Forrest Says China Iron Ore Dispute Risks Australian Economy - Bloomberg",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2tjazVScUxmWUJSMER4UXhDaGRFWGtBXzZZS1NhcFBtcXh0ZnhEem9BQTBFbDZlc0dQS3FRTm5fSm1zcURxdzZlXzlRTXN3VUtDYUFkMzhwT2U3N1owejN6U3k5VWM2aU9USzg5RC",
+    "sources": [
+      {
+        "name": "fortescue",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2tjazVScUxmWUJSMER4UXhDaGRFWGtBXzZZS1NhcFBtcXh0ZnhEem9BQTBFbDZlc0dQS3FRTm5fSm1zcURxdzZlXzlRTXN3VUtDYUFkMzhwT2U3N1owejN6U3k5VWM2aU9USzg5RC1ZUE0wNkJaWGVYV1pQSUg0OXJCODZ1eWstN0tfVGkzdlRyVDZzZFdySlVvcUE4eVhlU1hfUXVienNtd2xTNVRlNHVDaXZsUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nippon_steel-2026-12-03-062",
+    "date": "2026-12-03",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nippon Steel Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE00ZnUxNVlXc0VVQUZsMXBZS3dkSVAzb0tGeHlRYmtoWVhwNXpBYndCaGxWaVdSTVIzUm9QZ1VxbF9qSUVRdndmLXlaM28zS3VHUXVtanVsS3JLTldSMDJBVHk5c093MXhnN0tJMA?oc=",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00ZnUxNVlXc0VVQUZsMXBZS3dkSVAzb0tGeHlRYmtoWVhwNXpBYndCaGxWaVdSTVIzUm9QZ1VxbF9qSUVRdndmLXlaM28zS3VHUXVtanVsS3JLTldSMDJBVHk5c093MXhnN0tJMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cleveland_cliffs-2026-12-03-063",
+    "date": "2026-12-03",
+    "companies": [
+      "cleveland_cliffs"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Cleveland-Cliffs names son of current CEO as successor - Construction & Demolition Recycling",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGlCVnZEQnZxaTlSaThTLVJCYk5ZUy05UXF4Vm4zUEQ3ZjJJTVNXWTBzVXQ3ZkI1NDNCY1ZEWk1mMnQ2b3FJRThzUUlnOE11LWNPRXlmSHl0YTN3Q0tNYWRLR1pFMU02YlNtT29nTn",
+    "sources": [
+      {
+        "name": "cleveland_cliffs",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGlCVnZEQnZxaTlSaThTLVJCYk5ZUy05UXF4Vm4zUEQ3ZjJJTVNXWTBzVXQ3ZkI1NDNCY1ZEWk1mMnQ2b3FJRThzUUlnOE11LWNPRXlmSHl0YTN3Q0tNYWRLR1pFMU02YlNtT29nTnBudi02T3l4WDdBMkVha1dSaGhScnAtNjFfcVVJTHlKZ25HM2xNMnQ3WFVIYldLVEVmYm1sTUNaSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "reliance-2026-12-03-064",
+    "date": "2026-12-03",
+    "companies": [
+      "reliance"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Form 4 Reliance, Inc: Arthur Ajemyan (SVP, CFO) For: 1 December - Investing.com Nigeria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPVE53OW1OMUI3UzFGVF9hbXdzUE5ncDFKQm1ILVdWczlfMl9MbEJWem9IWXpTY0dudzJvLWNBZk1iTjBjN0lFN2NiRVIwM1NDVXVPM1d3Ty14ZURlbkk4azBJRWZPUnRiaEhfaUMySE",
+    "sources": [
+      {
+        "name": "reliance",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVE53OW1OMUI3UzFGVF9hbXdzUE5ncDFKQm1ILVdWczlfMl9MbEJWem9IWXpTY0dudzJvLWNBZk1iTjBjN0lFN2NiRVIwM1NDVXVPM1d3Ty14ZURlbkk4azBJRWZPUnRiaEhfaUMySEtmZjNPajRsMk5qWG9NVnAxS29xc2ZTQi05NlRtQ0xtUHQyTHp3cVFsN1Jud0k1QlhoQ19pbkRfa2pHdWpsOGJHaGJCamMxZWdTa0E?oc=5",
         "type": "rss"
       }
     ]
