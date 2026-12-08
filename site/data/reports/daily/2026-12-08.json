@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:54:50.721824Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "fortescue-2026-12-08-026",
+      "importance_score": 0.85,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端"
+      ],
+      "title": "Australia saw iron ore exports fall by 10.4% m/m in November",
+      "companies": [
+        "fortescue",
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://gmk.center/en/news/australia-saw-iron-ore-exports-fall-by-10-4-m-m-in-november/"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_steel-2026-12-08-011",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "POSCO and Hyundai Steel shares rally despite US tariffs on strong demand for Korean steel - 머니투데이",
+      "companies": [
+        "hyundai_steel",
+        "posco"
+      ],
+      "related": {
+        "customers": [
+          "hyundai_steel"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general",
+        "trade_policy"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12d3R1dF9acXdGbFFGMldJZFUwXzhpMFVTWld3WnhmTWVVZXRDVjlQdl8wdmtJbDJWaDhsZGtjSUgwSkhMX2lmNTRBNV92WTRwRkQ4Q3V2aGhicTZGak5sS3hZdTZfMndCamFTVA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-08-027",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "China cut steel exports by 1.4% y/y in January-November",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.75
+      },
+      "source_url": "https://gmk.center/en/news/china-cut-steel-exports-by-1-4-y-y-in-january-november/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-08-035",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "China’s November Iron Ore Imports Post an Annual Decline for a Third Month - The China-Global South Project",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTnZWelZzMVZ0amtNVGtBaGFoYTEwdzBHZEY3TVBubWtWb1JNV0gwUUxJaExlaENtb2oyOUs3Z05NeVJGckltZjVEaFNRWnFjdWlnSG5iUV94d0hMYzJxbTFPdFU2MW5ENGUtSXhOZVRVTkZTa0I2MlhrYU5qM3BDS1A3bkZ0QWRtNEM3R0FvT3ZMWnpuN1E?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-08-036",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "SAIL records best-ever April-November steel production and sales - PSU Watch",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWGlNOXB0ZW5hMFB5YjY1QU82aV9kOTRyUXdISFNhMjdDdXhyWElxWUE2YTVmeFl2TVhUZFEzTHVSWjVQLVc4MnF6b1l1eWVuWjRBZ2V4ZEEtLXFZazBrdWw0Zi01ekl3QjZ5RWtyc3ptbVZNUDdUcDcwNmMxZHVPd3FSLUxZcG0yNmVFQnE4VWZ4bm9nSndjcXh3Q1ZSd9IBqwFBVV95cUxPTE13QnAzR1Nta2pGcVlvOUtuVEVnUnhIZGdET00xSkxKTlpKSjlKUFBQY0M5a3ZUd1BrVGxPclBvZHRCT1FWMmFwXzhpa0szYTNidk1sa09HNHMzck9KTlVTcVplLUtNUFFWSFZrOG9oMmZQaU9wVHdsX012UmdvOVlxRVprcjEtWkNWMkszWndZTF9iaFF5VDg5TEpPZXlUQXBtSDJnSkFBbk0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 31,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.15,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity_utilization": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "steel_price": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 37,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 28,
+      "negative": 7
+    },
+    "top_companies": [
+      {
+        "id": "tata_steel",
+        "count": 6
+      },
+      {
+        "id": "arcelormittal",
+        "count": 5
+      },
+      {
+        "id": "nucor",
+        "count": 3
+      },
+      {
+        "id": "fortescue",
+        "count": 2
+      },
+      {
+        "id": "nippon_steel",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 31
+      },
+      {
+        "id": "steel_price",
+        "count": 3
+      },
+      {
+        "id": "trade_policy",
+        "count": 2
+      },
+      {
+        "id": "capacity_utilization",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 554,
+    "dup_title": 321,
+    "too_old": 137,
+    "gate1_blocked": 19,
+    "gate2_blocked": 27,
+    "passed": 50,
+    "pass_rate": "21.5%",
+    "gate2_block_rate": "11.6%",
+    "gate2_samples": [
+      "Rio Tinto to Contribute AU$30 Million for Remote Pilbara Aboriginal Housing - marketscreener.com",
+      "Rio Tinto Limited (RTNTF): New Buy Recommendation for This Basic Materials Giant - The Globe and Mai",
+      "JP Morgan upgrades Rio Tinto as miners offer value after 30% correction - Proactive financial news",
+      "Rio Tinto Group (LSE:RIO) Commits To 25 Years Of Gladstone Solar Power - Yahoo Finance",
+      "Aboriginal group steps up Fortescue criticism over water use - Reuters"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 37 則事件，焦點為塔塔鋼鐵、安賽樂米塔爾、Nucor相關動態：「Australia saw iron ore exports fall by 10.4% m/m in November」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Australia saw iron ore exports fall by 10.4% m/m in November（鋼鐵產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "POSCO and Hyundai Steel shares rally despite US tariffs on strong demand for ...（鋼鐵產業通用、貿易政策）",
+        "level": "yellow"
+      },
+      {
+        "text": "鋼品價格話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

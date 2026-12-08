@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-08",
+  "date_range": {
+    "start": "2026-12-02",
+    "end": "2026-12-08"
+  },
+  "generated_at": "2026-12-08T19:54:50.834911Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "fortescue-2026-12-08-026",
+      "date": "2026-12-08",
+      "title": "Australia saw iron ore exports fall by 10.4% m/m in November",
+      "importance_score": 0.85
+    },
+    {
+      "type": "sentiment_reversal",
+      "subject": "fortescue",
+      "subject_type": "company",
+      "this_week_sentiment": -0.2,
+      "last_week_sentiment": 0.25,
+      "delta": -0.45,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "hyundai_steel",
+      "company_b": "posco",
+      "co_mention_count": 3,
+      "rank": 3
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "nucor",
+      "company_b": "steel_dynamics",
+      "co_mention_count": 3,
+      "rank": 4
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 134,
+      "last_week": 164,
+      "week_over_week_change": "-18%",
+      "sentiment_this_week": -0.04
+    },
+    "trade_policy": {
+      "this_week": 5,
+      "last_week": 12,
+      "week_over_week_change": "-58%",
+      "sentiment_this_week": 0.0
+    },
+    "coking_coal_scrap": {
+      "this_week": 2,
+      "last_week": 6,
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": 0.12
+    },
+    "steel_price": {
+      "this_week": 5,
+      "last_week": 6,
+      "week_over_week_change": "-17%",
+      "sentiment_this_week": 0.0
+    },
+    "capacity_utilization": {
+      "this_week": 1,
+      "last_week": 6,
+      "week_over_week_change": "-83%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "arcelormittal": {
+      "event_count": 12,
+      "sentiment_avg": -0.04,
+      "rank": 2
+    },
+    "tata_steel": {
+      "event_count": 24,
+      "sentiment_avg": -0.04,
+      "rank": 1
+    },
+    "cleveland_cliffs": {
+      "event_count": 10,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "hyundai_steel": {
+      "event_count": 8,
+      "sentiment_avg": 0.06,
+      "rank": 5
+    },
+    "vale": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "nippon_steel": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "us_steel": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "posco": {
+      "event_count": 3,
+      "sentiment_avg": 0.17,
+      "rank": 10
+    },
+    "reliance": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 14
+    },
+    "steel_dynamics": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "fortescue": {
+      "event_count": 5,
+      "sentiment_avg": -0.2,
+      "rank": 9
+    },
+    "cmc": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "nucor": {
+      "event_count": 8,
+      "sentiment_avg": -0.06,
+      "rank": 6
+    },
+    "rio_tinto": {
+      "event_count": 6,
+      "sentiment_avg": -0.17,
+      "rank": 7
+    },
+    "suncoke": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 15
+    },
+    "feng_hsin": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 16
+    },
+    "bhp": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 17
+    },
+    "tung_ho": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 18
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 290,
+        "last": 301,
+        "change_pct": -3.7
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-02",
+      "event_count": 79,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 64,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 38,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-05",
+      "event_count": 13,
+      "sentiment_avg": -0.1
+    },
+    {
+      "date": "2026-12-06",
+      "event_count": 8,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-07",
+      "event_count": 51,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-08",
+      "event_count": 37,
+      "sentiment_avg": -0.13
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-02 ~ 2026-12-08）共 290 則事件，重點為「Australia saw iron ore exports fall by 10.4% m/...」。鋼鐵產業通用、貿易政策、鋼品價格為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "安賽樂米塔爾",
+        "reason": "本週出現 12 則相關事件且情緒偏負面，需特別關注。"
+      },
+      {
+        "company": "塔塔鋼鐵",
+        "reason": "本週出現 24 則相關事件且情緒偏負面，需特別關注。"
+      },
+      {
+        "company": "Cleveland-Cliffs",
+        "reason": "本週出現 10 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
