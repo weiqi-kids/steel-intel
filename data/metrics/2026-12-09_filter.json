@@ -1,0 +1,16 @@
+{
+  "total_raw": 554,
+  "dup_title": 319,
+  "no_date": 0,
+  "too_old": 135,
+  "gate1_fail": 15,
+  "gate2_fail": 23,
+  "passed": 62,
+  "gate2_samples": [
+    "BHP Group Ltd (ASX:BHP): How Do Infrastructure and Reserves Support Its Cost Position? - Kalkine",
+    "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply - WSJ",
+    "Rio Tinto's US$2.9B Kennecott Plan, Silver Stream Sold - Investing News Network",
+    "Rio Tinto Group (RIO) Franco-Nevada Corporation, - M&A Call - Slideshow (NYSE:RIO) 2026-12-09 - Seek",
+    "Aboriginal group steps up Fortescue criticism over water use - Reuters"
+  ]
+}
