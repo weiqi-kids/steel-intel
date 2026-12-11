@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:53:06.653892Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tata_steel-2026-12-11-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Former French tennis player Henri Leconte to add star power to Tata Steel World 25K Kolkata - Telegraph India",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQU9WQXRTdExFTi10OGJFWWRpZXI5YmxSek92N2VPbGtsWmx3bURENnJZTkJqMDNLY05Faml1eFhVU3Z5aDk0bi1mQUptVlBkTEdpMFZKbGNUcGx0T0cwRFJpdWlfRXhwdmIwcFhLSDczNnM0VnBQMVRPZFRyN2ppSE1LaXQ1d1QwWExJTVN3REE0Tmp6ZG5URnRvRTBfa2xRT1BpQnEwN2I1WW9YYWRYeW03UXhhdGJUOWthU3hEQ1A4Rjdkcnp5T2pNZ21faGIzMWJZMXBqN0loZ3JFdHZ5T05XREFmbTFXSnNFWmpHcmY3aXBuNUhz0gH8AUFVX3lxTE1rUVhKb3dINjZMdkl0anEzM2tISno0RU5NMmlwN29aTWpXTkNkTXV3c1l3WWJmQXJBeGg1RUJYMGRrMlVRZ1hUUUt0UTU1dEh5cHNpUmV2elQ0R2VoUEhYWWNSbTNMYTlySDE1dEhUTGlmejAzWjZYNzl2cjVQendNODRzcFA0R29UOWxuZTZYdnd6NHh4dVNLaWp4c0hGM3p6UVU5ZjdqeDlyb2lCTDdvSVRwRnRYNEV3ckhFQnJCU2Q3VWMyZnIxd2RJSHlvNGxkRGpYRjJKTjNNWHQ3VUR1OUtIc2ZkQXllZEt4M3ZQV1RpUnVrVW9Nc0JOVg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "cleveland_cliffs-2026-12-11-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Position notes, Cleveland-Cliffs: how much of the $612 million reaches the people buying shares at $11? - Quantisnow",
+      "companies": [
+        "cleveland_cliffs"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdElhUV9nYjdCSGt1NFY5d2NfMlpuT2RCZThqa25wcDVnaF9ZTUxfOXhSSVBqTU45Q21sQWxMenZaRC1QZG1YQm40MjV1bDRKZWR5T09tRmJNY3RhNHE0TWttdFk5YkdqNU1QcWxpbHRvZFpxcFBEeUY2ekthSnVIcXVLZldlM28zbGtkS3FyUEx0U0V6NXluOXhUUGZ4TXNiaXdXOGw2Qm00ZVBXdi1Z?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tata_steel",
+        "count": 1
+      },
+      {
+        "id": "cleveland_cliffs",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 516,
+    "dup_title": 286,
+    "too_old": 140,
+    "gate1_blocked": 19,
+    "gate2_blocked": 26,
+    "passed": 45,
+    "pass_rate": "19.6%",
+    "gate2_block_rate": "11.3%",
+    "gate2_samples": [
+      "BHP Group Ltd Stock (BHP) Moved Down by 3.00% on Dec 10: Drivers Behind the Movement - TradingKey",
+      "Rio Tinto invests $2.9B in Kennecott Copper Mine, extending operations to 2041 - KSL",
+      "Rio Tinto Backs Utah Copper Mine With $2.9 Billion Plan and Silver Financing - finchannel",
+      "Rio Tinto's US$2.9B Kennecott Plan, Silver Stream Sold - Investing News Network",
+      "Fortescue Ltd- Fortescue Prices Inaugural Panda Bond - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為塔塔鋼鐵、Cleveland-Cliffs相關動態：「Former French tennis player Henri Leconte to add star pow...」。主要關注主題為鋼鐵產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Former French tennis player Henri Leconte to add star power to Tata Steel Wor...（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Position notes, Cleveland-Cliffs: how much of the $612 million reaches the pe...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
