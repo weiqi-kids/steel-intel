@@ -1,11 +1,11 @@
 {
-  "total_raw": 552,
-  "dup_title": 312,
+  "total_raw": 1043,
+  "dup_title": 625,
   "no_date": 0,
-  "too_old": 144,
-  "gate1_fail": 16,
-  "gate2_fail": 24,
-  "passed": 56,
+  "too_old": 265,
+  "gate1_fail": 32,
+  "gate2_fail": 48,
+  "passed": 73,
   "gate2_samples": [
     "Why Fortescue is lagging BHP and Rio Tinto - The Motley Fool Australia",
     "Rio Tinto invests $2.9B in Kennecott Copper Mine, extending operations to 2041 - KSL",

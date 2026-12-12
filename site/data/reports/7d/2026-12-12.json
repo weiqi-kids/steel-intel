@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T00:59:24.197298Z",
+  "generated_at": "2026-12-12T23:31:15.725450Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,23 +18,23 @@
       "type": "emerging_relation",
       "company_a": "nucor",
       "company_b": "steel_dynamics",
-      "co_mention_count": 3,
+      "co_mention_count": 4,
       "rank": 2
     },
     {
       "type": "emerging_relation",
       "company_a": "cleveland_cliffs",
       "company_b": "steel_dynamics",
-      "co_mention_count": 3,
+      "co_mention_count": 4,
       "rank": 3
     }
   ],
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 106,
+      "this_week": 109,
       "last_week": 113,
-      "week_over_week_change": "-6%",
+      "week_over_week_change": "-4%",
       "sentiment_this_week": -0.01
     },
     "coking_coal_scrap": {
@@ -50,10 +50,10 @@
       "sentiment_this_week": 0.0
     },
     "trade_policy": {
-      "this_week": 5,
+      "this_week": 6,
       "last_week": 4,
-      "week_over_week_change": "+25%",
-      "sentiment_this_week": 0.2
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.17
     },
     "capacity_utilization": {
       "this_week": 2,
@@ -71,7 +71,7 @@
     "suncoke": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 12
+      "rank": 13
     },
     "tata_steel": {
       "event_count": 13,
@@ -91,7 +91,7 @@
     "cmc": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 13
+      "rank": 14
     },
     "arcelormittal": {
       "event_count": 8,
@@ -99,44 +99,44 @@
       "rank": 3
     },
     "nippon_steel": {
-      "event_count": 7,
+      "event_count": 8,
       "sentiment_avg": 0.0,
-      "rank": 5
+      "rank": 4
     },
     "posco": {
       "event_count": 2,
       "sentiment_avg": 0.25,
-      "rank": 8
+      "rank": 9
     },
     "steel_dynamics": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 14
+      "rank": 15
     },
     "nucor": {
       "event_count": 8,
       "sentiment_avg": 0.12,
-      "rank": 4
+      "rank": 5
     },
     "cleveland_cliffs": {
       "event_count": 2,
       "sentiment_avg": 0.0,
-      "rank": 9
+      "rank": 10
     },
     "feng_hsin": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 15
+      "rank": 16
     },
     "hyundai_steel": {
       "event_count": 2,
       "sentiment_avg": 0.25,
-      "rank": 10
+      "rank": 11
     },
     "bhp": {
-      "event_count": 1,
+      "event_count": 3,
       "sentiment_avg": 0.0,
-      "rank": 16
+      "rank": 8
     },
     "tung_ho": {
       "event_count": 1,
@@ -146,7 +146,7 @@
     "warrior_met": {
       "event_count": 2,
       "sentiment_avg": 0.0,
-      "rank": 11
+      "rank": 12
     },
     "us_steel": {
       "event_count": 1,
@@ -167,9 +167,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 259,
+        "this": 276,
         "last": 330,
-        "change_pct": -21.5
+        "change_pct": -16.4
       }
     }
   },
@@ -181,37 +181,37 @@
     },
     {
       "date": "2026-12-07",
-      "event_count": 54,
+      "event_count": 55,
       "sentiment_avg": -0.03
     },
     {
       "date": "2026-12-08",
-      "event_count": 53,
+      "event_count": 54,
       "sentiment_avg": -0.08
     },
     {
       "date": "2026-12-09",
-      "event_count": 55,
+      "event_count": 58,
       "sentiment_avg": 0.06
     },
     {
       "date": "2026-12-10",
-      "event_count": 45,
+      "event_count": 48,
       "sentiment_avg": 0.01
     },
     {
       "date": "2026-12-11",
-      "event_count": 42,
+      "event_count": 45,
       "sentiment_avg": 0.0
     },
     {
       "date": "2026-12-12",
-      "event_count": 1,
-      "sentiment_avg": 0.0
+      "event_count": 7,
+      "sentiment_avg": -0.04
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 259 則事件，重點為「Australia saw iron ore exports fall by 10.4% m/...」。浦項製鐵、現代製鐵表現正面，整體氣氛穩健。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 276 則事件，重點為「Australia saw iron ore exports fall by 10.4% m/...」。浦項製鐵、現代製鐵表現正面，整體氣氛穩健。",
     "watchlist": [
       {
         "company": "力拓",

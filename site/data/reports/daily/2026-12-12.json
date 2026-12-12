@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T00:59:24.110025Z",
+  "generated_at": "2026-12-12T23:31:15.603622Z",
   "top_events": [
     {
       "rank": 1,
@@ -21,11 +21,103 @@
         "score": 0.0
       },
       "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNlBYZTQxNXdteTJ2MVBKMkdIbjhQbXk1X1NULURDTjdQcENRemg0a1E0aTBuS0pUSDR0MzJ5MGgyVWhwNjRFTEFZaHJIRnVGTzRwbi1OQWU2RzQyNmExZi1oZTZlLUlBU2t4UWlyVWp0WmtEZ0tOZmlHYXlKdHgtTVpMYkZuUU9IbUhCN052dUJadEFYSjgtSU11VURraFo5UnFXQXc3MjZRZ3N2bVZTSjZIejRuQnJIWjJJMFpFd01XcXlxWThmWENvVTFwb0RwN0trcDYzYkFlUE9k?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "bhp-2026-12-12-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "BHP Group (ASX:BHP) Updates Pilbara Heritage Protections In Native Title Deal - Yahoo Finance",
+      "companies": [
+        "bhp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGZZMTlzOWJHZGt2bEhNUkxVRG1wNWV5bHduWEM0eUpyWEtkeXlkTXdoUUxOV1JyLW9vd3l1VTNEaFNYMzZGNHZqaEFKbklYdzVtendFNU0zbUxBbk9WdUJ2amRoaUVNT1pmT0pTdGZDUVB3M2pSMFREdlNCVnFxam5wdk9Kd3BjYUNjVmxUb3RDQUxR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "bhp-2026-12-12-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "What Is BHP Group (ASX:BHP) Signalling With Its New Pilbara Heritage Deal? - Simply Wall St",
+      "companies": [
+        "bhp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXJERTJIaXZnRVBfVmhEanl5TzdSZVVERnRBay1IZDZ5WThFQU5GczB3bHFEWkpnc0xORWszRl9NUDJWMHRGWkF4YjF5UzJRMTZGVFg3UjNxVnhSU09YZGNqdkxHRHN1c00yNmhRa3JxUTJBdjRvdWlDajktdHNtRGZ4cWx3cFZKVktvN2ViWG0teHRISkRiNmNkYV9QQ3VSOHZFRGJIQ3lDUG1jS2JBc1NDWHpuSEJBek5SUlBhR054LUY5Z2NWR242VHXSAdIBQVVfeXFMT2E3UERtakpKX2plUTJxSlBEOFhHejVXSGd3Z2V5MFhQLUNWNHZhOXVPY2J1Q3V2MjY3MFRuaHpSWjRla2xPeFMtNGRCNlhKaEluVGdDc2Jsc1o5THdoY2cwRDZZVGZ0dkJNQ2FwdGo2T2tsUDNPaWZHNjJUeWVCTHQtYnk0S1FwSVczeV9IdTZieWVrNFpYcXNfTmQ1OTNyZG1yZEdrakpDcG1ZOE92QjRaYzZ4VC1rZDdfel9BWHJjQXFwSTlVdGczdXZ2Y1NBOHBR?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nippon_steel-2026-12-12-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Primetals Wins Electric Steelmaking Project from Nippon Steel Slovakia - Machine Maker",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVlyYXNvQTZvdzA2SzVtb05xNEEzNHFvV2ktVzBLUWlHY3B1SEZOMTk4UVAtV0VOVkItb3NUQmlnSUhYZktIb3JYMEZ1LUNpelBaRlBZZlVYdHU0ODE1bUpyV1d4RWlRQ2dFajNSYS1OVmRlQ3VKUDBIazdUQUxBR3g0UkVaUkxfNk0zUUQtaXZtd3JVd1FSNF84dzJnc0FiV3hWSzR4cw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-12-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "3 U.S. Manufacturing Stocks Retail Investors Are Screening As Tariffs Return - Yahoo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "trade_policy"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTB3RDVsZngwTHBuZmtXZW1HYUlJU0R0bjRGdmtHbWVZS0J6ZFFsVmUxMlhmNjlxUnl3MDVNTGNxWVBockFOVGYzUUlMTWtsZmZoSzV1b3ZlYVpTYjFHSGdmYlRzckh0QU1UaTY0UFhOOTFYWFpLaFJFem5NNnZKd1cxVEhlTUJ3ekl1SjJvSmp6c2RUeF9UZld3Yks?oc=5"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
       "today": 1,
       "7d_avg": 0,
       "30d_avg": 0,
@@ -38,29 +130,42 @@
   },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 1,
+    "total_events": 7,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 1,
-      "negative": 0
+      "neutral": 6,
+      "negative": 1
     },
-    "top_companies": [],
+    "top_companies": [
+      {
+        "id": "bhp",
+        "count": 2
+      },
+      {
+        "id": "nippon_steel",
+        "count": 1
+      }
+    ],
     "top_topics": [
       {
         "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "trade_policy",
         "count": 1
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 552,
-    "dup_title": 312,
-    "too_old": 144,
-    "gate1_blocked": 16,
-    "gate2_blocked": 24,
-    "passed": 56,
-    "pass_rate": "23.3%",
-    "gate2_block_rate": "10.0%",
+    "total_raw": 1043,
+    "dup_title": 625,
+    "too_old": 265,
+    "gate1_blocked": 32,
+    "gate2_blocked": 48,
+    "passed": 73,
+    "pass_rate": "17.5%",
+    "gate2_block_rate": "11.5%",
     "gate2_samples": [
       "Why Fortescue is lagging BHP and Rio Tinto - The Motley Fool Australia",
       "Rio Tinto invests $2.9B in Kennecott Copper Mine, extending operations to 2041 - KSL",
@@ -71,14 +176,14 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 1 則事件，焦點為鋼鐵產業通用相關動態：「Mesabi Metallics invests in full production potential - M...」。主要關注主題為鋼鐵產業通用，市場情緒中性。",
+    "summary": "今日共 7 則事件，焦點為必和必拓、日本製鐵相關動態：「Mesabi Metallics invests in full production potential - M...」。整體情緒偏負面，需留意潛在風險。",
     "signals": [
       {
         "text": "Mesabi Metallics invests in full production potential - Mesabi Tribune（鋼鐵產業通用）",
         "level": "green"
       },
       {
-        "text": "建議持續監控後續發展動態。",
+        "text": "BHP Group (ASX:BHP) Updates Pilbara Heritage Protections In Native Title Deal...",
         "level": "green"
       }
     ]

@@ -1,9 +1,22 @@
 {
   "date": "2026-12-12",
-  "total_events": 1,
-  "by_company": {},
+  "total_events": 7,
+  "by_company": {
+    "bhp": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "nippon_steel": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
   "by_topic": {
     "industry_general": {
+      "count": 4,
+      "sentiment_avg": -0.06
+    },
+    "trade_policy": {
       "count": 1,
       "sentiment_avg": 0.0
     }
