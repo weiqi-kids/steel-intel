@@ -1,0 +1,16 @@
+{
+  "total_raw": 552,
+  "dup_title": 312,
+  "no_date": 0,
+  "too_old": 144,
+  "gate1_fail": 16,
+  "gate2_fail": 24,
+  "passed": 56,
+  "gate2_samples": [
+    "Why Fortescue is lagging BHP and Rio Tinto - The Motley Fool Australia",
+    "Rio Tinto invests $2.9B in Kennecott Copper Mine, extending operations to 2041 - KSL",
+    "Jefferies upgrades Rio Tinto to Buy from Hold, sets price target at $102 - TradingView",
+    "Rio Tinto Backs Utah Copper Mine With $2.9 Billion Plan and Silver Financing - finchannel",
+    "Rio Tinto's US$2.9B Kennecott Plan, Silver Stream Sold - Investing News Network"
+  ]
+}
