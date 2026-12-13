@@ -1,0 +1,16 @@
+{
+  "total_raw": 548,
+  "dup_title": 339,
+  "no_date": 0,
+  "too_old": 150,
+  "gate1_fail": 18,
+  "gate2_fail": 25,
+  "passed": 16,
+  "gate2_samples": [
+    "Franco-Nevada Bets $2.75 Billion on Rio Tinto's Utah Silver Stream - Nasdaq",
+    "Franco-Nevada Bets $2.75 Billion on Rio Tinto's Utah Silver Stream - TradingView",
+    "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply - WSJ",
+    "Rio Tinto invests $2.9B in Kennecott Copper Mine, extending operations to 2041 - KSL",
+    "Rio Tinto Backs Utah Copper Mine With $2.9 Billion Plan and Silver Financing - finchannel"
+  ]
+}
