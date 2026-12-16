@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:20:52.055362Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rio_tinto-2026-12-16-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rio Tinto Will Invest More Than A$100 Million In A New Airport Terminal In Paraburdoo - TradingView",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaWsxaVV1MWxadmRhNGcyaGZRbjlVeTJiRXd3N3hqRzFCYlNqelFRWmo4WmxETGwzZG5KQXNGb080MFBTX0xwLTNzVTh1cmhiVExiazVhUXhNTHNsem9ZSFI4TXR0YVRUWU9aNUQyTDFENFNXTTNGODRVS2F6UWtKV0xhN3NPNzZQS1ZZY0gxMldlNkluSTNER25XOW9Xb1QzWmEtRkZtbWxpb0FYZW52cmdXYmFTZm9xQ2hEN2wyTmFBVTB3NnJfR3JZSENJMkV2WDZzVEtsV3RwSUNObV9iQ2JUMVlDTXh4VkhZ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "fortescue-2026-12-16-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Fortescue (ASX:FMG): ASX 20 Iron Ore Major Debuts a Panda Bond - Kalkine Media",
+      "companies": [
+        "fortescue"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDM5QzZySzA5aEFUai1qdlZDM3JqMms0MnA3bXFkdUh1dmtJX28zcEc4aVdCZ05oNXBPMllBWVl1U3dTb0N4T2tEWktJV0NKOWtuS0VOODQ0N2R3Z2dJb1Z0bmRHZVNQRTFzVkxaTEFORmY5Tk1PVzNJalBDRmlWd2pBVG4tYWpZdm1SczdfSG1uUGZtRHpIUVV0S3Q3di1PcGcybVYyWkU?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-16-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "South Korea accepts steel price undertakings as Japan rejects them - Chosunbiz",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "steel_price",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFl0ZFZIRXYyaXlrdEJ0WHlGaXV2M2R6RU1DYVJEaE5TaGR0NnlxN0JXaElBMzByR05MNUdKcFl3X3FadTB0MXNCUnZnUTk0M3BQbnZfYUozejNNeU51SlNNUjBVaTh2ckRhaGl4QkxITXNzaTlKY2pSUUFNMlJ2d1p30gGWAUFVX3lxTE5HN2xCV0pxRVR0bFY4S1dRYk91MFpxME9DeDdFS2wxWnFMeWZaRHJ2SGhUYU5YSlFlNjltcS1NMEFpWnRoSzRzemFZUEwxeWRpQVBfbTBLVXM5ODdmdEdnbHh5N1pIblRsV3VtemQyS1FhbXVXUjVadW5zd0s4XzVHbnY5YnJweVJ5Q0ZzWkJ4d0UwUGFVUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nucor-2026-12-16-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nucor Raises Quarterly Cash Dividend to $0.58 a Share - Gotrade",
+      "companies": [
+        "nucor"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZVBHSG1VUmZEUzZGNnh5V0VpRXI0WDlfSmM4YmRRbVlFWmx6RWVmdWxYTGRjUmNYSzRPbXRvMzdURGlVNkctZHI0X2h0SnF0SFdnaFI2MG9oZl9ITFk5VnNjblhoa21Fbm1WdHJUNFlYdGMyclRRYjNSR0JtTmM4VjhETHNIMlFfZkRJQXdCYkplUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "steel_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rio_tinto",
+        "count": 1
+      },
+      {
+        "id": "fortescue",
+        "count": 1
+      },
+      {
+        "id": "nucor",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "steel_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 551,
+    "dup_title": 295,
+    "too_old": 149,
+    "gate1_blocked": 15,
+    "gate2_blocked": 17,
+    "passed": 75,
+    "pass_rate": "29.3%",
+    "gate2_block_rate": "6.6%",
+    "gate2_samples": [
+      "Vale Scours Suppliers for Ties to Gangs the US Labels Terrorists - Bloomberg",
+      "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+      "Rio Tinto Copper Bet: $4B Push Despite AI Sell-Off - Everything-PR",
+      "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Yahoo Finance",
+      "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal - Bloomberg"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為力拓、FMG、Nucor相關動態：「Rio Tinto Will Invest More Than A$100 Million In A New Ai...」。主要關注主題為鋼鐵產業通用、鋼品價格，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Rio Tinto Will Invest More Than A$100 Million In A New Airport Terminal In Pa...（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Fortescue (ASX:FMG): ASX 20 Iron Ore Major Debuts a Panda Bond - Kalkine Media（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "鋼品價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
