@@ -1,11 +1,11 @@
 {
-  "total_raw": 551,
-  "dup_title": 295,
+  "total_raw": 1033,
+  "dup_title": 563,
   "no_date": 0,
-  "too_old": 149,
-  "gate1_fail": 15,
-  "gate2_fail": 17,
-  "passed": 75,
+  "too_old": 268,
+  "gate1_fail": 31,
+  "gate2_fail": 38,
+  "passed": 133,
   "gate2_samples": [
     "Vale Scours Suppliers for Ties to Gangs the US Labels Terrorists - Bloomberg",
     "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",

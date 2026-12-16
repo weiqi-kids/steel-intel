@@ -1,9 +1,56 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:20:52.055362Z",
+  "generated_at": "2026-12-16T18:32:13.600868Z",
   "top_events": [
     {
       "rank": 1,
+      "event_id": "vale-2026-12-16-005",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Rio Tinto and Vale show supply discipline as UBS warns of weak iron ore fundamentals - Proactive financial news",
+      "companies": [
+        "vale",
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWXg2UVV3RWU3c3kyOWQ4eEhwOHVmeW1pY05KMUJyUW1xaDBuWDR1dlB5cE1XNS02SjV0LXdLQTExcU40X0ZpZW1kQjVhRjlnbHNkZEUyT19iMEduMWsxSzBkT3dnMElkRE5sVGFhR3d5T2RzS2dYUmx2dF9OcHUzZDRvVzEta3p0X0x6eWN3Smc1MmFCMWFCUndvalgtdnVXanpWai1qT0thMGpKdDRsRE5FTy0wTXZmR25lM0dScGhKVHp1X0k0TXZ4Q0s3WWhjZ3p6elRiclplbnlqZS1ERG1qV1VsMUNZa2lR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-16-050",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "China cut real estate investment by 22% y/y over 11 months",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://gmk.center/en/news/china-cut-real-estate-investment-by-22-y-y-over-11-months/"
+    },
+    {
+      "rank": 3,
       "event_id": "rio_tinto-2026-12-16-001",
       "importance_score": 0.5,
       "importance_reasons": [],
@@ -25,7 +72,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaWsxaVV1MWxadmRhNGcyaGZRbjlVeTJiRXd3N3hqRzFCYlNqelFRWmo4WmxETGwzZG5KQXNGb080MFBTX0xwLTNzVTh1cmhiVExiazVhUXhNTHNsem9ZSFI4TXR0YVRUWU9aNUQyTDFENFNXTTNGODRVS2F6UWtKV0xhN3NPNzZQS1ZZY0gxMldlNkluSTNER25XOW9Xb1QzWmEtRkZtbWxpb0FYZW52cmdXYmFTZm9xQ2hEN2wyTmFBVTB3NnJfR3JZSENJMkV2WDZzVEtsV3RwSUNObV9iQ2JUMVlDTXh4VkhZ?oc=5"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "event_id": "fortescue-2026-12-16-002",
       "importance_score": 0.5,
       "importance_reasons": [],
@@ -47,7 +94,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDM5QzZySzA5aEFUai1qdlZDM3JqMms0MnA3bXFkdUh1dmtJX28zcEc4aVdCZ05oNXBPMllBWVl1U3dTb0N4T2tEWktJV0NKOWtuS0VOODQ0N2R3Z2dJb1Z0bmRHZVNQRTFzVkxaTEFORmY5Tk1PVzNJalBDRmlWd2pBVG4tYWpZdm1SczdfSG1uUGZtRHpIUVV0S3Q3di1PcGcybVYyWkU?oc=5"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "event_id": "unknown-2026-12-16-003",
       "importance_score": 0.5,
       "importance_reasons": [],
@@ -66,38 +113,18 @@
         "score": 0.0
       },
       "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFl0ZFZIRXYyaXlrdEJ0WHlGaXV2M2R6RU1DYVJEaE5TaGR0NnlxN0JXaElBMzByR05MNUdKcFl3X3FadTB0MXNCUnZnUTk0M3BQbnZfYUozejNNeU51SlNNUjBVaTh2ckRhaGl4QkxITXNzaTlKY2pSUUFNMlJ2d1p30gGWAUFVX3lxTE5HN2xCV0pxRVR0bFY4S1dRYk91MFpxME9DeDdFS2wxWnFMeWZaRHJ2SGhUYU5YSlFlNjltcS1NMEFpWnRoSzRzemFZUEwxeWRpQVBfbTBLVXM5ODdmdEdnbHh5N1pIblRsV3VtemQyS1FhbXVXUjVadW5zd0s4XzVHbnY5YnJweVJ5Q0ZzWkJ4d0UwUGFVUQ?oc=5"
-    },
-    {
-      "rank": 4,
-      "event_id": "nucor-2026-12-16-004",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Nucor Raises Quarterly Cash Dividend to $0.58 a Share - Gotrade",
-      "companies": [
-        "nucor"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZVBHSG1VUmZEUzZGNnh5V0VpRXI0WDlfSmM4YmRRbVlFWmx6RWVmdWxYTGRjUmNYSzRPbXRvMzdURGlVNkctZHI0X2h0SnF0SFdnaFI2MG9oZl9ITFk5VnNjblhoa21Fbm1WdHJUNFlYdGMyclRRYjNSR0JtTmM4VjhETHNIMlFfZkRJQXdCYkplUQ?oc=5"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "industry_general": {
-      "today": 3,
+      "today": 42,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": 0.0,
+      "sentiment_today": -0.01,
       "sentiment_7d_avg": null
     },
     "steel_price": {
@@ -109,50 +136,86 @@
       "consecutive_weeks_rising": 0,
       "sentiment_today": 0.0,
       "sentiment_7d_avg": null
+    },
+    "coking_coal_scrap": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity_utilization": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
     }
   },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 4,
+    "total_events": 54,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 4,
-      "negative": 0
+      "positive": 5,
+      "neutral": 44,
+      "negative": 5
     },
     "top_companies": [
       {
         "id": "rio_tinto",
-        "count": 1
-      },
-      {
-        "id": "fortescue",
-        "count": 1
+        "count": 10
       },
       {
         "id": "nucor",
-        "count": 1
+        "count": 7
+      },
+      {
+        "id": "arcelormittal",
+        "count": 5
+      },
+      {
+        "id": "tata_steel",
+        "count": 5
+      },
+      {
+        "id": "cmc",
+        "count": 3
       }
     ],
     "top_topics": [
       {
         "id": "industry_general",
-        "count": 3
+        "count": 42
+      },
+      {
+        "id": "capacity_utilization",
+        "count": 2
       },
       {
         "id": "steel_price",
+        "count": 1
+      },
+      {
+        "id": "coking_coal_scrap",
         "count": 1
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 551,
-    "dup_title": 295,
-    "too_old": 149,
-    "gate1_blocked": 15,
-    "gate2_blocked": 17,
-    "passed": 75,
-    "pass_rate": "29.3%",
-    "gate2_block_rate": "6.6%",
+    "total_raw": 1033,
+    "dup_title": 563,
+    "too_old": 268,
+    "gate1_blocked": 31,
+    "gate2_blocked": 38,
+    "passed": 133,
+    "pass_rate": "28.3%",
+    "gate2_block_rate": "8.1%",
     "gate2_samples": [
       "Vale Scours Suppliers for Ties to Gangs the US Labels Terrorists - Bloomberg",
       "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
@@ -163,14 +226,14 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 4 則事件，焦點為力拓、FMG、Nucor相關動態：「Rio Tinto Will Invest More Than A$100 Million In A New Ai...」。主要關注主題為鋼鐵產業通用、鋼品價格，市場情緒中性。",
+    "summary": "今日共 54 則事件，焦點為力拓、Nucor、安賽樂米塔爾相關動態：「Rio Tinto and Vale show supply discipline as UBS warns of...」。主要關注主題為鋼鐵產業通用、產能利用率、鋼品價格，市場情緒中性。",
     "signals": [
       {
-        "text": "Rio Tinto Will Invest More Than A$100 Million In A New Airport Terminal In Pa...（鋼鐵產業通用）",
-        "level": "green"
+        "text": "Rio Tinto and Vale show supply discipline as UBS warns of weak iron ore funda...（鋼鐵產業通用）",
+        "level": "yellow"
       },
       {
-        "text": "Fortescue (ASX:FMG): ASX 20 Iron Ore Major Debuts a Panda Bond - Kalkine Media（鋼鐵產業通用）",
+        "text": "China cut real estate investment by 22% y/y over 11 months（鋼鐵產業通用）",
         "level": "green"
       },
       {

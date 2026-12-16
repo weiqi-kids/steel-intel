@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:20:52.209511Z",
+  "generated_at": "2026-12-16T18:32:13.716271Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,9 +18,9 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 17,
+      "this_week": 56,
       "last_week": 148,
-      "week_over_week_change": "-89%",
+      "week_over_week_change": "-62%",
       "sentiment_this_week": -0.01
     },
     "trade_policy": {
@@ -30,56 +30,92 @@
       "sentiment_this_week": 0.0
     },
     "coking_coal_scrap": {
-      "this_week": 2,
+      "this_week": 3,
       "last_week": 4,
-      "week_over_week_change": "-50%",
-      "sentiment_this_week": -0.25
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": -0.17
     },
     "steel_price": {
       "this_week": 1,
       "last_week": 5,
       "week_over_week_change": "-80%",
       "sentiment_this_week": 0.0
+    },
+    "capacity_utilization": {
+      "this_week": 2,
+      "last_week": 2,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
     }
   },
   "company_7d_summary": {
     "tata_steel": {
-      "event_count": 5,
-      "sentiment_avg": 0.0,
-      "rank": 1
+      "event_count": 10,
+      "sentiment_avg": -0.1,
+      "rank": 2
     },
     "cleveland_cliffs": {
-      "event_count": 2,
+      "event_count": 5,
       "sentiment_avg": 0.0,
-      "rank": 2
+      "rank": 4
     },
     "bhp": {
       "event_count": 2,
       "sentiment_avg": 0.0,
-      "rank": 3
+      "rank": 9
     },
     "nippon_steel": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 6
+      "rank": 10
     },
     "rio_tinto": {
-      "event_count": 2,
+      "event_count": 11,
       "sentiment_avg": 0.0,
-      "rank": 4
+      "rank": 1
     },
     "fortescue": {
-      "event_count": 2,
+      "event_count": 3,
       "sentiment_avg": 0.0,
-      "rank": 5
+      "rank": 6
     },
     "warrior_met": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 7
+      "rank": 11
     },
     "nucor": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "vale": {
       "event_count": 1,
+      "sentiment_avg": -0.5,
+      "rank": 12
+    },
+    "cmc": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "arcelormittal": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "us_steel": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "chung_hung": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 14
+    },
+    "hyundai_steel": {
+      "event_count": 3,
       "sentiment_avg": 0.0,
       "rank": 8
     }
@@ -87,9 +123,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 240,
+        "this": 298,
         "last": 294,
-        "change_pct": -18.4
+        "change_pct": 1.4
       }
     }
   },
@@ -101,12 +137,12 @@
     },
     {
       "date": "2026-12-11",
-      "event_count": 52,
+      "event_count": 53,
       "sentiment_avg": -0.01
     },
     {
       "date": "2026-12-12",
-      "event_count": 12,
+      "event_count": 13,
       "sentiment_avg": -0.02
     },
     {
@@ -116,25 +152,33 @@
     },
     {
       "date": "2026-12-14",
-      "event_count": 51,
+      "event_count": 52,
       "sentiment_avg": 0.01
     },
     {
       "date": "2026-12-15",
-      "event_count": 63,
+      "event_count": 68,
       "sentiment_avg": -0.01
     },
     {
       "date": "2026-12-16",
-      "event_count": 4,
-      "sentiment_avg": 0.0
+      "event_count": 54,
+      "sentiment_avg": -0.01
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 240 則事件，重點為「Nippon Steel Slovakia has selected Primetals to...」。鋼鐵產業通用、焦煤與廢鋼、貿易政策為本週焦點話題。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 298 則事件，重點為「Nippon Steel Slovakia has selected Primetals to...」。淡水河谷情緒偏負面，建議留意相關風險。",
     "watchlist": [
       {
+        "company": "淡水河谷",
+        "reason": "本週情緒偏負面（-0.5），共 1 則相關事件，需關注後續發展。"
+      },
+      {
         "company": "塔塔鋼鐵",
+        "reason": "本週出現 10 則相關事件且情緒偏負面，需特別關注。"
+      },
+      {
+        "company": "Cleveland-Cliffs",
         "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
