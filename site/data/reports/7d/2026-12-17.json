@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-17",
+  "date_range": {
+    "start": "2026-12-11",
+    "end": "2026-12-17"
+  },
+  "generated_at": "2026-12-17T14:46:24.893583Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "steel_dynamics-2026-12-14-026",
+      "date": "2026-12-14",
+      "title": "How Investors Are Reacting To Steel Dynamics (STLD) U.S. Steel Tariff Focus - Simply Wall St",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 89,
+      "last_week": 132,
+      "week_over_week_change": "-33%",
+      "sentiment_this_week": -0.01
+    },
+    "trade_policy": {
+      "this_week": 3,
+      "last_week": 8,
+      "week_over_week_change": "-62%",
+      "sentiment_this_week": -0.17
+    },
+    "coking_coal_scrap": {
+      "this_week": 3,
+      "last_week": 4,
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": -0.17
+    },
+    "steel_price": {
+      "this_week": 4,
+      "last_week": 5,
+      "week_over_week_change": "-20%",
+      "sentiment_this_week": 0.13
+    },
+    "capacity_utilization": {
+      "this_week": 3,
+      "last_week": 2,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.17
+    },
+    "iron_ore_price": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.5
+    }
+  },
+  "company_7d_summary": {
+    "tata_steel": {
+      "event_count": 13,
+      "sentiment_avg": -0.08,
+      "rank": 3
+    },
+    "cleveland_cliffs": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "bhp": {
+      "event_count": 3,
+      "sentiment_avg": -0.33,
+      "rank": 9
+    },
+    "nippon_steel": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "rio_tinto": {
+      "event_count": 14,
+      "sentiment_avg": 0.07,
+      "rank": 2
+    },
+    "fortescue": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "warrior_met": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "nucor": {
+      "event_count": 20,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "vale": {
+      "event_count": 1,
+      "sentiment_avg": -0.5,
+      "rank": 14
+    },
+    "cmc": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "arcelormittal": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "us_steel": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "chung_hung": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 15
+    },
+    "hyundai_steel": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "steel_dynamics": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 311,
+        "last": 282,
+        "change_pct": 10.3
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-11",
+      "event_count": 53,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 13,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 7,
+      "sentiment_avg": -0.07
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 55,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 70,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 69,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 44,
+      "sentiment_avg": -0.01
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-11 ~ 2026-12-17）共 311 則事件，重點為「How Investors Are Reacting To Steel Dynamics (S...」。必和必拓、淡水河谷情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "必和必拓",
+        "reason": "本週情緒偏負面（-0.3），共 3 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "淡水河谷",
+        "reason": "本週情緒偏負面（-0.5），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "塔塔鋼鐵",
+        "reason": "本週出現 13 則相關事件且情緒偏負面，需特別關注。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

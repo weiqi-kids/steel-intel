@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:46:24.763818Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "steel_dynamics-2026-12-17-013",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Nucor rises, Steel Dynamics slides after issuing Q4 guidance (NUE:NYSE) - Seeking Alpha",
+      "companies": [
+        "steel_dynamics",
+        "nucor"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmNUa2piUHZyQmRfLTFkMU9sQ0VxTWpqMVpKcHczcmlKa1MxYnBVYm5sNXVBNkl6TlNaX3EzWHJ0WHprQ0I4eVcwTng0YjJaMTUyQVNycUkwRS00aVAwaWJkWEw3bXpIaGxCYkNEU0hNa09FN0FqNW91c2xxZ2x6YWxIV3ppVFB0cm5lMTROWm5VRGtGaEhLSE1xNVV0dw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "bhp-2026-12-17-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "BHP Shares Hold Steady As Miners Claw Back Losses While Bank Rout Drags Australia's ASX 200 To Fourth Loss - International Business Times Australia",
+      "companies": [
+        "bhp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91S0lueE9wbTdkanZ5cmdjQ29yVEwwQWhweENteHVIeFd3ZFlTTndVS0pESE9kMmVpWldJcTFYMFhYSjVhYWQ4VmFyam5FcVdPSlVLMjBFc0s1ZzEwMEZHYzF1THRILURYRXIxX2dQd2VwbFpLVlJCaE9FelVPazA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rio_tinto-2026-12-17-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rio Tinto Group (LSE:RIO) Unveils $12 Billion Capital Release To Back Copper Growth - Yahoo Finance",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FEWUJ6TGNmcEtidlpQQTR0STRFR2E3WThFT3Nhc3ZDQ3ZmQ2ZYVTY0REF6X3dhSWRTV0VZOENwR1oxUW9vMXdnallVamRxVDJ5bDg4NG9nUVBHRUpDajRZeldXY3ZzVERaaV9JYWszOENYa0NxY0M1VGkxU1RuRmZEeXFDUFJzRUVnMGI3R0h1SWJMYjlkcg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rio_tinto-2026-12-17-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hindalco and Rio Tinto to expand smelting capacity in India - Aluminium International Today",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXp0QzdqdDdudVFCVnBnX1NzeEZ4SjBPN0ZNR0FhZ3RXX2dyUTkwQWU0SC1hUTgwbjdrMXlIME1CUU5tVmoxNmJQRHRPMzJ6SmI1bjM4dm9jNGtSdHNVWUNhR0hmdi1rQ0lfa24yeUJaVEkxMG1adHJ4TFNiT2M2NUtoVWF1ZVluOFZsWmNnWE1JRG5Ra0E?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rio_tinto-2026-12-17-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hindalco, Rio Tinto explore Mahan smelting JV in India - Mining Technology",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN1JPZHhSR1RxZVFoRGNiWlRBN0oyaTlXdldCNEt6TlV2V3JxRDZPY3JGQXh6M0IwZTBidmlNOHhhY25tZ0xVNlhmN3NNNkg4Skcybk1vR1N0ZUw1bzJaQ2ZYZDRSSEVENl9yY0k3cEZNaUp6UElxaXRfS1lRR1lrS2tOU3FsTzJScmc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 33,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "steel_price": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "capacity_utilization": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "iron_ore_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 44,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 38,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "nucor",
+        "count": 13
+      },
+      {
+        "id": "us_steel",
+        "count": 4
+      },
+      {
+        "id": "rio_tinto",
+        "count": 3
+      },
+      {
+        "id": "cmc",
+        "count": 3
+      },
+      {
+        "id": "tata_steel",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 33
+      },
+      {
+        "id": "steel_price",
+        "count": 3
+      },
+      {
+        "id": "trade_policy",
+        "count": 2
+      },
+      {
+        "id": "capacity_utilization",
+        "count": 1
+      },
+      {
+        "id": "iron_ore_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 503,
+    "dup_title": 291,
+    "too_old": 112,
+    "gate1_blocked": 15,
+    "gate2_blocked": 20,
+    "passed": 65,
+    "pass_rate": "30.7%",
+    "gate2_block_rate": "9.4%",
+    "gate2_samples": [
+      "Vale Scours Suppliers for Ties to Gangs the US Labels Terrorists - Bloomberg.com",
+      "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+      "BHP and Rio Tinto will be surprise diesel ditchers - Breakingviews",
+      "Copper Price News: A $4 Billion Reason to Watch Rio Tinto Stock Closely Today - Barchart.com",
+      "Rio Tinto plc : Gets a Buy rating from UBS - www.marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 44 則事件，焦點為Nucor、U.S. Steel、力拓相關動態：「Nucor rises, Steel Dynamics slides after issuing Q4 guida...」。主要關注主題為鋼鐵產業通用、鋼品價格、貿易政策，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Nucor rises, Steel Dynamics slides after issuing Q4 guidance (NUE:NYSE) - See...（鋼鐵產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "BHP Shares Hold Steady As Miners Claw Back Losses While Bank Rout Drags Austr...",
+        "level": "green"
+      },
+      {
+        "text": "鋼品價格話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
