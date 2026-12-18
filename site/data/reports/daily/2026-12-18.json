@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:32:00.401887Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tata_steel-2026-12-18-005",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Elite Runners Eye Records At Tata Steel World 25K Kolkata - Rediff.com",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDdhZTl6RDFDU211LUtCTk8ybGIyTjgzSjBRd25TOFRNem5LWUgwRkFsWXhUQnBIMlRGcnZKTTJUOFJsb3ZpTnVKNm0wdkN0WEN6RF9JLUoyV1pzSm5qTEJycUo5eklRYlBuR1JDa3U3N3Zhc1Q0QV9oc0I2Ny0tZnlmOWNLQnhIYmQ4QmVraDdFYlpFSFA3ZjVyLVpzYmo0TmpGWHBvaFNvaTc4amdIa0lyYUYtVG9F0gG7AUFVX3lxTFBWZDJnNmdUZGJkZHlwTjk0Yk5kNUVKY2oyTGNhZjc4LVYydGljOVNJc2Z3b0tGaGo5LVNIX1RFQlJiRk9hVTVsaV9XMGFZR0dnSlRydVpuQnFmSGlWVWZMdUFEWExNakw5alZjUXFWRnRhV3prbl9Qekg5YTdyLVpDR0pZcFFNUUp0c2VIWkdiZng2TWVTZkVJZ0pJZEo0X2lfVTJCaXhpSi1sNExUaEVHdExRRzlWeFB1SGc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-18-022",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Iron ore set for second weekly loss as hot metal output hits nine-month low - marketscreener.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ2xzc2h4bUpZa0ZpWmo4REZlYXY3M3VYRW9NeGpQRW9VTXFIQndfMlM0OGE0MXRMUzVPNUF3bWVyMTJoWUhFUm8yYlBESVJ0MXdVZl9WYk1ZREJmZ0NSOHNPemQtbi1SN0xTZDhxOEdfajYyT1A5UkcyNXhBckJxbWluV2JwV2dDNXV5SkoxZlMzT1FVU1VveWZHTEwzNGNHbU4xa3FTQVFuYUZkdXBQbElYOXBDQ0lUbUNiMWE2UDFZSy1HYmd0amFR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rio_tinto-2026-12-18-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India Aluminium Weekly Roundup: Hindalco-Rio Tinto JV to Add 375,000t Capacity; Vedanta Billet Line Starts; Bauxite Supply Crisis Deepens - ChemAnalyst",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTW1PM0p3WXhEekllbHc2Wm5SbGRRQkFzckNHbmk2azY3dG1mMlRYeGZ0WGp0dXdXa0xkLV9VTTFGcVVaT3Fud1pBWUZMZllyQlhYYkRPbl9VR0U3OXpwalZ0RzhsQkltTGRtMll1RVNaY2ZzRkdRdnpCc295Tzl0M2p5MElocGRRMDAwTDhJdk5KZGtOZzA1VnAzWWZwQW1UOFJTb1VkaHJyZ3VLNmpTaA?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "fortescue-2026-12-18-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Barrenjoey Markets Downgrades Fortescue to Underweight, Adjusts Price Target to AU$13 - www.marketscreener.com",
+      "companies": [
+        "fortescue"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORFI1OV9sdXFaZG5aUUk3U1VYdkJka3FtR3M3V29HTldsZENoNnVWaW1fVXZ1S3d5M21KZGJvRnR6WllQYk0xRWY0bkRDa0F0a0hwY0ROeVIybk5pcGVEQW1YREJOc3ZzMFdkS3NGNHRYd2NnRXRFaVF0QW9ZTVhLcTJMY3RUSVVydThUNHN2VDJQcVhjWURJWVNtdl8xWE83NjBVRnF6amNxX3N1bmZ4Yjc3NThjT2NueVAyZXBBWU1RcEt6RmlhRUxBZzVhWU9haWNV?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "tata_steel-2026-12-18-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Devson Catalyst Secures Two Purchase Orders From Tata Steel - TradingView",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczZhWmlBdVZVX0ppOElkQkhSNzFMVHpMRE5NekZjTzQ2QzRuLXJUOFF5V3U5aXVTemNWTFRWM1FRSXRPblVpdmx2RzBTSE9Dcjc5dmx4SFB5TmwtQTNKNXU3aXBnMlRnMmY4TWx2SDVZX1F4WF9pMGFDRUQwS3FGc3BiQ0NOd2hmZ2QwX1dmWXB4VE1iSlczWTRlRHdhNlZXZ1BmUU1BbTVJaDh4bks4ME4ySThGdFVPT1BIMWRzYmI5U3g4MlJWaA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 22,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "coking_coal_scrap": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 15,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "tata_steel",
+        "count": 6
+      },
+      {
+        "id": "rio_tinto",
+        "count": 1
+      },
+      {
+        "id": "fortescue",
+        "count": 1
+      },
+      {
+        "id": "nucor",
+        "count": 1
+      },
+      {
+        "id": "gerdau",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 22
+      },
+      {
+        "id": "coking_coal_scrap",
+        "count": 2
+      },
+      {
+        "id": "trade_policy",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 362,
+    "dup_title": 217,
+    "too_old": 92,
+    "gate1_blocked": 9,
+    "gate2_blocked": 10,
+    "passed": 34,
+    "pass_rate": "23.4%",
+    "gate2_block_rate": "6.9%",
+    "gate2_samples": [
+      "BHP and Rio Tinto will be surprise diesel ditchers - Breakingviews",
+      "Rio Tinto’s $2.9 Billion Copper Bet Comes With a Bright Silver Lining - U.S. Gold Bureau",
+      "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter - Bloomberg",
+      "Rio Tinto Sharpens Growth Strategy With Capital Release Plan - Nasdaq",
+      "FORTESCUE LTD (FSUMF) Stock Price and Data - Business Insider"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為塔塔鋼鐵、力拓、FMG相關動態：「Elite Runners Eye Records At Tata Steel World 25K Kolkata...」。主要關注主題為鋼鐵產業通用、焦煤與廢鋼、貿易政策，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Elite Runners Eye Records At Tata Steel World 25K Kolkata - Rediff.com（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Iron ore set for second weekly loss as hot metal output hits nine-month low -...（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "焦煤與廢鋼話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

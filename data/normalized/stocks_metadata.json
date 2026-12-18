@@ -1,20 +1,20 @@
 {
   "vale": {
     "earliest": "2002-03-21",
-    "latest": "2026-12-17",
-    "count": 6227,
+    "latest": "2026-12-18",
+    "count": 6228,
     "history_complete": true
   },
   "bhp": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "rio_tinto": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "warrior_met": {
@@ -31,128 +31,128 @@
   },
   "cmc": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "arcelormittal": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "nippon_steel": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6724,
+    "latest": "2026-12-18",
+    "count": 6725,
     "history_complete": true
   },
   "jfe": {
     "earliest": "2002-09-26",
-    "latest": "2026-12-17",
-    "count": 6012,
+    "latest": "2026-12-18",
+    "count": 6013,
     "history_complete": true
   },
   "posco": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "tata_steel": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6726,
+    "latest": "2026-12-18",
+    "count": 6727,
     "history_complete": true
   },
   "nucor": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "steel_dynamics": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "cleveland_cliffs": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "gerdau": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "china_steel": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "chung_hung": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "tung_ho": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "feng_hsin": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "baosteel": {
     "earliest": "2000-12-12",
-    "latest": "2026-12-17",
-    "count": 6411,
+    "latest": "2026-12-18",
+    "count": 6412,
     "history_complete": true
   },
   "hyundai_steel": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6738,
+    "latest": "2026-12-18",
+    "count": 6739,
     "history_complete": true
   },
   "reliance": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "ta_chen": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "spring_rain": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "tenaris": {
     "earliest": "2002-12-16",
-    "latest": "2026-12-17",
-    "count": 6040,
+    "latest": "2026-12-18",
+    "count": 6041,
     "history_complete": true
   },
   "etf_slx": {
     "earliest": "2006-10-17",
-    "latest": "2026-12-16",
-    "count": 5073,
+    "latest": "2026-12-17",
+    "count": 5074,
     "history_complete": true
   }
 }
