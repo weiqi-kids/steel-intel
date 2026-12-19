@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:45:15.547633Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "arcelormittal-2026-12-19-002",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Rajat Naithani joins ArcelorMittal Nippon Steel India as Channel Marketing Manager - Exchange4Media",
+      "companies": [
+        "arcelormittal",
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMEZPUEFia0JlTFZVSmFfUC1wTVVXMXVoT1RLU3RXc0tuODJnZ3JwREFQQ01NSVk4d1RFXzRmNEFYVHZ1aVFVSGNFTHhwaHFtZEJJdVRLZlNYUDZ4LTh1OFpLRmg4V2kwWUNXdC1VbGxBTDhMSURCSEZSYzRGVlZNOXg5QTI0VmFpQjRxbENpTHYxVlY3UmlpZnFkVVZqcURDbXNpaENQbWxIa25YV3U1VFRsMlNOT0hsTnlCQ01UUjhLOG5TeUEzRTRCNFJSM2hjQjRRMjdRc0JEQmlwV3h3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tata_steel-2026-12-19-006",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Tata Steel World 25K Kolkata: Conducive conditions and a healthy bonus may push elite runners to vie for event record - The Hindu",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQ0hROHJsVmtSTEZIcW1ldVdaakFOQ1RkWi1ZU1hJcXNYSHR0NnJGb1lDVTFXcHlrcklKaXdYdWNkOTFqNTUwekc5SWtaeGN0czdacmRlbzk0eFhhc3FOR1BiMWZ3OUtIMWY1VnpjaDBVbEtMRzk4Z0RqNGJnQkROdlFOY0YxcHpZQWYwbERLbHBNLTJZaWg1TzhuVjBGejdIclphZnpIYjFVV3pnSEY0bFpwLXpMNWFCRmVNZ082YVJObUxCREppVlNXemluQlNUemNBd2VCcVNha3RNUkZOVElEc3ZYYzJKb2VZNy1ocl9McTZkU1p5Q1prMWdrM3RjZkRRYURZVk7SAY8CQVVfeXFMT3dlTWZlanc0QW00UzhjOFhJYk91d3E1Y0kzREJmMkY2VGcyT0ZoX21TVUNwNk1QbTQzazltVHdIck0zWm5VWkc2bmZENVJab2xlbHhqeWg0cFVXeUM5N3FuN2dEME12MjlMM3BMS2RqT1JsVWNsbXdsQWRKYnA3cWxFaXYxeHNDcGRrbnJObmxlaDNwT0F5d0NzR19Yb3NZY2ljUk81LUxTd2NMWVBEWGpHTzB5Vk9hamRwaGxSQkZDNjRzRVZLaHZDLTFreHNEZ1B4eDVaNHlEOUVkR0lLUV9FYVl2TGFwWEhEOW9JZFJ5LTRKOEwxd0FHMWFXbjRKTTZXdi14dWJIODQ3Wlh1Zw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "warrior_met-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Warrior Met Coal (HCC) Jumps 3.9%, GF Score 85/100 - GuruFocus",
+      "companies": [
+        "warrior_met"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "coking_coal_scrap",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdnBPaDg0RlBySGZUWHFEU1hRV1dvcE1EanM0YVNuNnZuY3dnOUpqQUp3RmQ1WkNJMlJzT2tUUHBPTjF3Y01tdEJNOXl2MkxYaWR1dDIwWXpIODUzcEEyRTdlTkRqOUtJNEFteDFxampRZElpSUoyNTNocWdGQXRXUHNzZGRDWkROcm40?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-19-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US Steel Invests $475 Million in Gary Works RH Degasser - Machine Maker",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVUZ5eF85TThRN19taXJJVVdMRzU2RWotR1hvdTRvbFRVLVh0R3ZrdzM2bldxRUtxWjh5LVRoS2FZa3FEU3pCbmFPWmhoQzM4UmxtaFZ2aVBFWnMtTmVPblFDZkhOUlpzRnJ1aDRob0tBd0NXX19rOXE5V3k2N3hpNng1UWt5SFViNGpJRlhMd0lWUQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "tata_steel-2026-12-19-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tata Steel: Caught Between Upstream And Downstream - BusinessLine",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRzBYOFdudUswanU0S1RuMkVlbzJKcmhCaktzbVplZkxVdnVOSmJFTnU5Yk1DYUFFTG1HMkgyWkVqWGVNcU5BV3h4bUFmY1daV052ZzJ2aHJZOFZIbmRIcXh0c0YwNnB2aHJPYW5RcFUwVkpIQktGdHdPbUdsblc2V2Fjb2FkdFZIUWdDMEdJS20wVDh0N0kwYS1vSF9fQ1VEUGc0ajVXcmk1QWgtdHdkOUQxZFRaMUtRb0JULVMwVTJ6S2k4UXNKZ1JBUUhxd3F4MzNqWUp5Zk14aXFMdUpHZXJwONIB6gFBVV95cUxOMF9QRXA5blQyQm4wQm1OZVpnUVRsdlRhRFp0Q29NcjVMTWluNGpSaXlkanpia3A3LTBuRWZ0UlE5U293ODlGT2RuUmdIY05xNE9IdlRzN0E5STFpOGFoa05VSFFDTnlvaVJVSkc1M201VU10ZHlhb0hmU1hFbGY3OGJsb1BfTEg5d1hkR0hyZmZfQ29jWGRWVWNsaEdvQTdyNEJ2dTcyT05EeGZ2UDNtVFAtMV9tcXBrRWR5eFcwQ0JPOFZ4UC1zZ28weUtUOU94RU1GX0h2SzIwU2Y2OEdVTEkzWE9GRWhqU0E?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "coking_coal_scrap": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.14,
+      "sentiment_7d_avg": null
+    },
+    "capacity_utilization": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 7,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tata_steel",
+        "count": 3
+      },
+      {
+        "id": "warrior_met",
+        "count": 1
+      },
+      {
+        "id": "arcelormittal",
+        "count": 1
+      },
+      {
+        "id": "nippon_steel",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 7
+      },
+      {
+        "id": "coking_coal_scrap",
+        "count": 1
+      },
+      {
+        "id": "capacity_utilization",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 541,
+    "dup_title": 321,
+    "too_old": 152,
+    "gate1_blocked": 11,
+    "gate2_blocked": 25,
+    "passed": 32,
+    "pass_rate": "14.5%",
+    "gate2_block_rate": "11.4%",
+    "gate2_samples": [
+      "Vale Scours Suppliers for Ties to Gangs the US Labels Terrorists - Bloomberg",
+      "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+      "BHP and Rio Tinto will be surprise diesel ditchers - Breakingviews",
+      "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter - Bloomberg",
+      "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply - WSJ"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 7 則事件，焦點為塔塔鋼鐵、Warrior Met Coal、安賽樂米塔爾相關動態：「Rajat Naithani joins ArcelorMittal Nippon Steel India as ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Rajat Naithani joins ArcelorMittal Nippon Steel India as Channel Marketing Ma...（鋼鐵產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Tata Steel World 25K Kolkata: Conducive conditions and a healthy bonus may pu...（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "焦煤與廢鋼話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

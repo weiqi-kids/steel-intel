@@ -19,14 +19,14 @@
   },
   "warrior_met": {
     "earliest": "2017-04-13",
-    "latest": "2026-12-17",
-    "count": 2434,
+    "latest": "2026-12-18",
+    "count": 2435,
     "history_complete": true
   },
   "suncoke": {
     "earliest": "2011-07-21",
-    "latest": "2026-12-17",
-    "count": 3876,
+    "latest": "2026-12-18",
+    "count": 3877,
     "history_complete": true
   },
   "cmc": {
@@ -151,8 +151,8 @@
   },
   "etf_slx": {
     "earliest": "2006-10-17",
-    "latest": "2026-12-17",
-    "count": 5074,
+    "latest": "2026-12-18",
+    "count": 5075,
     "history_complete": true
   }
 }
