@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:59:20.931885Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-20-008",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Iron ore prices in China show a downward trend in December",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "iron_ore_price",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.75
+      },
+      "source_url": "https://gmk.center/en/news/iron-ore-prices-in-china-show-a-downward-trend-in-december/"
+    },
+    {
+      "rank": 2,
+      "event_id": "rio_tinto-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "QMM Mandena: Rio Tinto unit idles 1,800 staff in Madagascar - DNE Africa",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XWk9USUlhOHdpOEhYTktncjNzQmYxZVZKMi1fOXJVelVoVDRPalBhRXFsZGtHWGFRM3hJdFhtUlVvUVpXTnhmQ1dqOEY0dFp4SGVndTg4T1JSUXkxc2dsMllPek5wVTBUTDZ1NXNHTklHM0N3X1JLUVUwZVI?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tata_steel-2026-12-20-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tata Steel World 25K: Tanzanias Gabriel Geay makes history, Ethiopias Alemayehu wins womens title - The Tribune",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWFkT3lsV2QtT05rYjRtaldnVldQQjNPcWowUVdfUHNaVVBJc093LTRMREpmUkV6cFhieHJKTkNiNXRFbTFONEpUZW5LR3VmOE9qOFRNUmtMeE5YY2pEY1BJanl2OHBJQVFMSi1WY1drYUZyZWdzTnh1MHNxdHJyeTk4SUJBZ0FOT3BselppVGZwNGh2SjVtS0NtaTJvTnAyRDRpN0hsSFViMXNMWjcwVV9WYTRLc1g0S2lNX1JtX2ZhbGloTkNoRk1OVTFYbnc3UW9FTWtma0PSAdwBQVVfeXFMTnk2QlYtLWw4WE05VnV2bHFLSmtvOG92SndfaEJMbWlZQk5GNmROVlBJT0tkMzBxMnRRTWJsaVozU1Q5LVkzZDVtamRWNS1Dek5wUzlhUUc2WE5UUXF3dkNjMzd1bTk0OWpja2F4VzJuWXI0T2M5bXpKSGdtQkY4Z19tRVF5NlM2VzdyZlJnUldFME9EWnVybXNfMjVtT0xtTmJEM3JLbFRoaWx1V2UyZWtpb093R1VaU3F5ZjREUmRCandYU2Ffdm1sYkN3V0EzYlZaRUJOUmpGWW15Tw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tata_steel-2026-12-20-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Thrilling Finishes Mark Tata Steel World 25K Kolkata - Rediff.com",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkljcFZJYmdIM1dITWRZUDJVSW9nUDVxM1UtMm40TjlVb01CVDFLWVlZVEdTRHBFREJaMHZ4TU1HT3dMMVp4Q1JmcmdUNnNMU2F4VU9NLTE1a21rRUVFRV95RWVFS1h6VUxQS2JLRHgyREd5MFcyNUVhV2kteHZ0eEdvZjUwbVNYTEhqQ2V2aFFROEdRMTZCTkZIVmJHcko0OHlOWE5Dakk1UdIBrAFBVV95cUxQS0dpWDZkaXU4RVJmRURsMWQwQ2dTQmY4N3YwUW1oanc5clA2WWpSRWFPNEhLSUhVMDN2R1lhSjNZUHNjV3JZcnd6WFhMNXE0TE9NLVdZMERRbTlrd1J2Nl9VVm8xSk5wTFFrOGE4QkdjbzRMV0ktUXVUYVFCbHJMRWxGZ0hhNW9RUUN5SlR5YnlxQ1U2RXFmT3NzWF9rNVdfMDNLNm9wV1Zld2RQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "tata_steel-2026-12-20-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tata Steel World 25K: Geay, Alemayehu clinch elite titles; Olympian Dhyani impresses among Indian women - Sportstar",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN0p5aEtoeHN6TktrZWhLRDVxaEJKOHRLYU5NMkFzcl9MQ3I1cl9sLTlLX1VzV1FfdnpUWXdVWnpQWDUxYlBtdWk4NkNQbjAwRDdTbmdwc2k5cHMxVFgyb2p0VFlLQl9HeHJPV3Z0OUdTTURkNERrVVByc2s5MEZFLUlWWkdTOXdHdGgzQzNVdlRlQW82UWpPMUxtQjlYVFJaY0Y5Ulgwak5EOFRBdHJnODRxZlRJWkdkck5HOThYS2pLNkNqWFpZSGI2bi1YVlNRci1PVzUzajhnZTd2SlZlN0kwVWV1YjE0UUR3MtIB8wFBVV95cUxQX0tsdUltclNTaGFYSThUMkxTUjRZWWVfaEdFZ0xTN0wxbGxWWWlWU1Zoa0hONHBPekNNTmZGZmhEdFA3SlRvTFVPZVZ6VzlmNmNfNnBFeWVIWmxOZTRBVVRJVmNsZTh6NEpHTkVYWEtNWFJfdnpIZUh0ZXlkTTdOSWIzRzNQd1otdmxjWVlJcXRTNkNLS1RPekg2bmJXLW1waVN1eFB1SnM2d0NjSGlRbC1RRWxvQjExOWgwQW1BYVdOMUtWSlNqU1QxaGhqNkNlWDFZRkhrZWhMa3h3aHlyS09tU0V0NnBMSk01bmtTcFhfRTg?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.09,
+      "sentiment_7d_avg": null
+    },
+    "iron_ore_price": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.38,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 9,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "tata_steel",
+        "count": 4
+      },
+      {
+        "id": "rio_tinto",
+        "count": 1
+      },
+      {
+        "id": "feng_hsin",
+        "count": 1
+      },
+      {
+        "id": "hyundai_steel",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 8
+      },
+      {
+        "id": "iron_ore_price",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 543,
+    "dup_title": 329,
+    "too_old": 160,
+    "gate1_blocked": 13,
+    "gate2_blocked": 22,
+    "passed": 19,
+    "pass_rate": "8.9%",
+    "gate2_block_rate": "10.3%",
+    "gate2_samples": [
+      "Vale Scours Suppliers for Ties to Gangs the US Labels Terrorists - Bloomberg",
+      "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+      "Learn Why The Bull Case For Rio Tinto (LSE:RIO) Could Change Following Class Action Settlement Appro",
+      "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter - Bloomberg",
+      "Exploring Rio Tinto Eurobotically - ESA"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 9 則事件，焦點為塔塔鋼鐵、力拓、豐興鋼鐵相關動態：「Iron ore prices in China show a downward trend in December」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Iron ore prices in China show a downward trend in December（鐵礦砂價格、鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "QMM Mandena: Rio Tinto unit idles 1,800 staff in Madagascar - DNE Africa",
+        "level": "green"
+      },
+      {
+        "text": "鐵礦砂價格話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
