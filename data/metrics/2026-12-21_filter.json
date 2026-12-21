@@ -1,0 +1,16 @@
+{
+  "total_raw": 532,
+  "dup_title": 301,
+  "no_date": 0,
+  "too_old": 141,
+  "gate1_fail": 14,
+  "gate2_fail": 24,
+  "passed": 52,
+  "gate2_samples": [
+    "Vale S.A. (VALE) Stock Price, News & Analysis - StockTitan",
+    "Vale Scours Suppliers for Ties to Gangs the US Labels Terrorists - Bloomberg.com",
+    "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+    "McEwen Copper: Rio Tinto Increases Interest to 35.4% - Yahoo Finance",
+    "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter - Bloomberg.com"
+  ]
+}
