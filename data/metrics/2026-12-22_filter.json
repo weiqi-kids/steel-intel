@@ -1,0 +1,16 @@
+{
+  "total_raw": 529,
+  "dup_title": 301,
+  "no_date": 0,
+  "too_old": 145,
+  "gate1_fail": 13,
+  "gate2_fail": 21,
+  "passed": 49,
+  "gate2_samples": [
+    "Vale S.A. (VALE) Stock Price, News & Analysis - StockTitan",
+    "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+    "McEwen Copper: Rio Tinto Increases Interest to 35.4% - Yahoo Finance",
+    "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter - Bloomberg.com",
+    "Fortescue Ltd (ASX:FMG) - www.intelligentinvestor.com.au"
+  ]
+}

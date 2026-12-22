@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:26:16.130993Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-22-039",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "What to expect from inflation and international reserves: the NBU’s answer",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://gmk.center/en/news/what-to-expect-from-inflation-and-international-reserves-the-nbu-s-answer/"
+    },
+    {
+      "rank": 2,
+      "event_id": "bhp-2026-12-22-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ASX 200: BHP Group Tracks Iron Ore and Copper into Christmas (ASX:BHP) - Kalkine Media",
+      "companies": [
+        "bhp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmlEa2I5ODJlZFdZckNtS2NxX18wZTF6dVZGRnYwY1VCd3diVEJVOTE2TGJ2bXNGODVtWEQwQ29YX2Fwd2lBQTlibWtmZzBKSG1xWExicjV4U18xLWxQRVdYY1BhTUZuU3ZYUm12VzNydDNtb1h2Y3pBa0daZE9zMklGQTI3RkVTN2RVaG9ieEVqVkQ3clFVLUY0ZUdZR3d0bUlVa2FwX203YlVvanNr?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rio_tinto-2026-12-22-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto - Reuters",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkdiaXFUZFhaMzJyakdfLTktVEt6QnFINm1mMWx3SUlRYjl5T0pTTWdKNkpEd3ZKYnhmY2ZDM0c0Z0hmVElwMDREWEtpV2hBVlYxWGNwcFdfQ19lVnZsQUNNTnpYOTQ1VHFZTi1pdjZEcUpvbHo0OTE5RHhwcTE0dUl0WkxvU1BYclR6S29EeDlyU3ZVNEY3cUQyU1VzcWlCaDFyY3UtbTljb0kxOWZ5SDFvV2djYWZ4NTJKekNSUE5Da0JJRVFUYWxJREEzTWZaVklycHBQTmVLR1k?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rio_tinto-2026-12-22-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Stellantis Stock (STLA) Climbs Amid $228M Copper Mining Stake Sale to Rio Tinto (RIO) - TipRanks",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnN6WmZja0VTbGozX2V1Q0hTbmNqalQzc0V5ejNDTnd5eGcwTzRQRERwMjNuMUZHU2VnOTJ0U21mYnVyYld0NzE2QXNDY0FSNlczRTRZRk84akVpOS01U240RWUxNmx0eGwycmxBTEl6YzE5SURSdlhnQmZwZzU1TDN4a185TEZWSzlnbXBVTzJpRW5hTHdsN29vV001TGRHZ0dsZ1RHYWpiaHM3ZzM4?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rio_tinto-2026-12-22-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rio Tinto doubles McEwen Copper stake in $228 million deal - Mining.com",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUtXcGFWUzhJODNIV2F0ZFZsdnViUXdnd1Z1T0hpcVlMazhMTTJNVFhZOXFhRVU3Q1c5SmQ0S19iUXdGUGFWTEVHQk11bVlSWEdfZHc4VEZwV0RveWEyaEZWM3pwczFXTjN1QXlUYzhjNHUxY1pJVVpYZ29lcWoyTkZpdm9UQnMz?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 29,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "steel_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity_utilization": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 42,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 39,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "rio_tinto",
+        "count": 12
+      },
+      {
+        "id": "nucor",
+        "count": 4
+      },
+      {
+        "id": "arcelormittal",
+        "count": 3
+      },
+      {
+        "id": "fortescue",
+        "count": 2
+      },
+      {
+        "id": "nippon_steel",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 29
+      },
+      {
+        "id": "trade_policy",
+        "count": 3
+      },
+      {
+        "id": "steel_price",
+        "count": 1
+      },
+      {
+        "id": "capacity_utilization",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 529,
+    "dup_title": 301,
+    "too_old": 145,
+    "gate1_blocked": 13,
+    "gate2_blocked": 21,
+    "passed": 49,
+    "pass_rate": "21.5%",
+    "gate2_block_rate": "9.2%",
+    "gate2_samples": [
+      "Vale S.A. (VALE) Stock Price, News & Analysis - StockTitan",
+      "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+      "McEwen Copper: Rio Tinto Increases Interest to 35.4% - Yahoo Finance",
+      "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter - Bloomberg.com",
+      "Fortescue Ltd (ASX:FMG) - www.intelligentinvestor.com.au"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 42 則事件，焦點為力拓、Nucor、安賽樂米塔爾相關動態：「What to expect from inflation and international reserves:...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "What to expect from inflation and international reserves: the NBU’s answer（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "ASX 200: BHP Group Tracks Iron Ore and Copper into Christmas (ASX:BHP) - Kalk...（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "鋼品價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
