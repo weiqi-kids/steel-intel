@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:22:07.503954Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-25-016",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Iron Ore Heads For Third Weekly Loss As Chinese Demand Weakens - Finimize",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.75
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmdmSURTWURGTlhzbXpjanlQam1FUGg5dFlGaGFlOEYwVE5mNlVNYnNjMFJ2YThBQ05Dam12NnZXenFDTDYtcVBVb3lnYnl3UUw3c2JqaTBkaHVKYXI4VThGNVV3S093emJ2YTNqcTBlMjZ3LThRRGp4M3pjeHhYclhQTVZhVkpOX0tmMnRhRFVTS2tqQlE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rio_tinto-2026-12-25-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market - AL Circle",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNay0tdmJTakEzSjJudDV5dzYzY0ZFbWVhMjNaZTJWYzRjVE96bk9ZOVRqVGFmUTAyQUYxMGJqNE0tUENnQnltXzRyVGFzOHA4Tm5aRW80cmpqWnhWTmhZUHI3Z1U5b3h3T21SZ05ObWdkV245bmJLM1NQTllxWGpuaG9CUUVYV2lsaG5EWEViUjVKT2I0OTNKSWJiNzZOcG1qMUxkSnl5ZVh3VVdJ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rio_tinto-2026-12-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rio Tinto (RIO) Jumps 0.0%, GF Score 77/100 - GuruFocus",
+      "companies": [
+        "rio_tinto"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHRTNFZlYlBCR1pqYzdKS2tObHplWkpmVGFtVlVMZGZyOWFjUTNQMG5wUU1FcmhFTThaOFYzbG5kcjEtakdCekNxRVZHOGpOLS1jejlUM1RCTGJZMXpKZE5scVNuaEFrVTNHbWhGT1prTWM3UDVNYjl6X2NRR1c5YnV3?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "fortescue-2026-12-25-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "CITIWARRANTS 20.0533 FMG MINI SHORT (ASX:FMGKOT) - www.intelligentinvestor.com.au",
+      "companies": [
+        "fortescue"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzVBWTZycTFXUGR5MTBmdXh6VHlGakRkODMxTGg4d1ZyQ0FnWG5tVTVwRDZzX1c0dTFVVGM4YTRLekhEX3FmQnNubmZDT0M3NEh3V01BaTZNUUJVMnM0NkZIWUlSZlZNYnUyTmpiZ2JDS09FLVVSazNNR3NGZENua1lYZGhpdXl2UVhkcGJEY3VyRFNYeXc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "warrior_met-2026-12-25-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Warrior Met Coal (HCC) Stock Sees Fair Value Cut As Analysts Temper Valuation - Yahoo Finance",
+      "companies": [
+        "warrior_met"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "coking_coal_scrap"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTgwN3Q4LXBJSm5KR1ZDTUxOQzhISVpXUmRZT3R2ZlZKdU1pZ002SzdlUVo3UVA4eFFCSlhaaDBrdEh2Nmpid2NqRDFiRHAyRVZ0NGVfODVXSV9lelZhaEo5YzlFYk85V0x2X1ZiZlo1MnpaNExPNXIzTFNITno0eXBfU1hfVDdoRVhnU0VBMDlYc1BobGc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "coking_coal_scrap": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 13,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "rio_tinto",
+        "count": 2
+      },
+      {
+        "id": "fortescue",
+        "count": 1
+      },
+      {
+        "id": "warrior_met",
+        "count": 1
+      },
+      {
+        "id": "cmc",
+        "count": 1
+      },
+      {
+        "id": "arcelormittal",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      },
+      {
+        "id": "coking_coal_scrap",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 492,
+    "dup_title": 294,
+    "too_old": 133,
+    "gate1_blocked": 12,
+    "gate2_blocked": 17,
+    "passed": 36,
+    "pass_rate": "18.2%",
+    "gate2_block_rate": "8.6%",
+    "gate2_samples": [
+      "BHP Group Limited: Copper Story Priced In, We Stay Neutral (BHP) - Seeking Alpha",
+      "BHP Group Ltd(BHP) Stock Price Today | Quotes & News - Moomoo",
+      "Fortescue Ltd Market Cap – BX:FVJ - TradingView",
+      "Fortescue Ltd (ASX:FMG) - www.intelligentinvestor.com.au",
+      "GLJ Research Adjusts Fortescue's Price Target to AU$6 - www.marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為力拓、FMG、Warrior Met Coal相關動態：「Iron Ore Heads For Third Weekly Loss As Chinese Demand We...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Iron Ore Heads For Third Weekly Loss As Chinese Demand Weakens - Finimize（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market - AL...（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "焦煤與廢鋼話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

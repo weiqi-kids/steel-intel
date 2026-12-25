@@ -43,14 +43,14 @@
   },
   "nippon_steel": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "jfe": {
     "earliest": "2002-09-26",
-    "latest": "2026-12-24",
-    "count": 6017,
+    "latest": "2026-12-25",
+    "count": 6018,
     "history_complete": true
   },
   "posco": {
@@ -115,8 +115,8 @@
   },
   "baosteel": {
     "earliest": "2000-12-12",
-    "latest": "2026-12-24",
-    "count": 6416,
+    "latest": "2026-12-25",
+    "count": 6417,
     "history_complete": true
   },
   "hyundai_steel": {
