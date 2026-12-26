@@ -1,5 +1,61 @@
 [
   {
+    "id": "us_steel-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [
+      "us_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "U.S. Steel Announces $475 Million Investment in Gary Works - The Chicago Crusader",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOMmdWcE5QdFBiS2E0cVcyTGYzSHlBRVB5ZHZoS0VUZGtNUU9mN2QxTzRXUngxUDd4Vm5LUkNxMGNTVy1KTHU3aGJfZzhBNWRSLXdnQUw4SUhQVEI3R3FvWGRjV1ZDemlvaG1tNkxReX",
+    "sources": [
+      {
+        "name": "us_steel",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMmdWcE5QdFBiS2E0cVcyTGYzSHlBRVB5ZHZoS0VUZGtNUU9mN2QxTzRXUngxUDd4Vm5LUkNxMGNTVy1KTHU3aGJfZzhBNWRSLXdnQUw4SUhQVEI3R3FvWGRjV1ZDemlvaG1tNkxReXFLeTlPYXQxaVJCQ0lqbl8yemQ5aUd5YW1pUWdkNFBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-002",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ukrainian ferroalloy plants have exhausted their safety margin — UkrFA",
+    "summary": "<p>Ukrainian ferroalloy plants have been idle since November and are staying afloat solely on prepayments from customers. As a result, they have already used up their financial safety cushion, and the",
+    "sources": [
+      {
+        "name": "gmk_center",
+        "url": "https://gmk.center/en/news/ukrainian-ferroalloy-plants-have-exhausted-their-safety-margin-ukrfa/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-003",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Marcegaglia prepares to start construction of €1.5 billion green steel plant in France",
+    "summary": "<p>Italy’s Marcegaglia group is entering the final stage of preparations for its green steel project in Fos-sur-Mer, France. Construction is expected to begin in early January, with the final investme",
+    "sources": [
+      {
+        "name": "gmk_center",
+        "url": "https://gmk.center/en/news/marcegaglia-prepares-to-start-construction-of-e1-5-billion-green-steel-plant-in-france/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "rio_tinto-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [
@@ -299,6 +355,104 @@
       {
         "name": "google_steel_industry",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmdmSURTWURGTlhzbXpjanlQam1FUGg5dFlGaGFlOEYwVE5mNlVNYnNjMFJ2YThBQ05Dam12NnZXenFDTDYtcVBVb3lnYnl3UUw3c2JqaTBkaHVKYXI4VThGNVV3S093emJ2YTNqcTBlMjZ3LThRRGp4M3pjeHhYclhQTVZhVkpOX0tmMnRhRFVTS2tqQlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nippon_steel-2026-12-25-017",
+    "date": "2026-12-25",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Suzuki e SKY Uses Nippon Steel Grades to Trim Crash Part Weight - The EV Report",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5tdDhFSXFBN1A5c3NQM0NPN3ZWUWFvTFlQTHh0Y2Y4dkhZSHcwcElHcTFHZGl2Z1VXZXltQm1DVGptRHdOTUoxY1dybjUtRVROeWZOQm1sYVB6SjJHYjU1NHJDYzJyV0VUNUhLR0Vsc2",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tdDhFSXFBN1A5c3NQM0NPN3ZWUWFvTFlQTHh0Y2Y4dkhZSHcwcElHcTFHZGl2Z1VXZXltQm1DVGptRHdOTUoxY1dybjUtRVROeWZOQm1sYVB6SjJHYjU1NHJDYzJyV0VUNUhLR0Vsc20wZ2F6eE10aw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cleveland_cliffs-2026-12-25-018",
+    "date": "2026-12-25",
+    "companies": [
+      "cleveland_cliffs"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cleveland-Cliffs Stock Rose 14.6% in the Week Steelworkers Ratified New Contracts - PrimeXBT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1U5XzNuc3hnNS1EdXJaTnhXdnI2TUNYV1IyNUtyQVFteWJORVNzNDI5LWcxSU8tTDUzNV9ySDAtMW01VjVJcHlYWlhkZUJSenNIWlFieXRDTS1vQXFqNm56N2h3MFJTZkp4cUxMZm",
+    "sources": [
+      {
+        "name": "cleveland_cliffs",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1U5XzNuc3hnNS1EdXJaTnhXdnI2TUNYV1IyNUtyQVFteWJORVNzNDI5LWcxSU8tTDUzNV9ySDAtMW01VjVJcHlYWlhkZUJSenNIWlFieXRDTS1vQXFqNm56N2h3MFJTZkp4cUxMZm1yNWZxUFVJV1lnN1dXUk50Mnhya1MzeXBIUjFBZy03Y2pXZ2ZMdi1WT3hWeGg3Zi15VzJSUVJoQWx0VUU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tung_ho-2026-12-25-019",
+    "date": "2026-12-25",
+    "companies": [
+      "tung_ho"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tung Ho Steel Enterprise Corp. Market Cap – TWSE:2006 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBSQUlzSG04by1qeUJFU1dkVTY4TktkNzh2SWFIN0RiYVZmcjVrbkV6X0wxZWtXWmZTZjZVLXpRcWowYWNZZHprbWw5Qnp1QnFrNWJiWW45Qlgwb2tmTjIxektfaWIxNnFUN2xGam5pTn",
+    "sources": [
+      {
+        "name": "tung_ho",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSQUlzSG04by1qeUJFU1dkVTY4TktkNzh2SWFIN0RiYVZmcjVrbkV6X0wxZWtXWmZTZjZVLXpRcWowYWNZZHprbWw5Qnp1QnFrNWJiWW45Qlgwb2tmTjIxektfaWIxNnFUN2xGam5pTnhFV2FLSm9J?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "feng_hsin-2026-12-25-020",
+    "date": "2026-12-25",
+    "companies": [
+      "feng_hsin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Feng Hsin Steel Co. Ltd. Market Cap – TWSE:2015 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1TVV85alFIUVBUeVRuSEw1dFRNQ19yeTRJenpmMGpJNGdxemNGanZrQ2g0OV9ya3NfU25wV1AwTWZlSFJ1blFzWnZPNlJvd2psa0MtVTZkaTZHOUVUczlSb0hZVHkwdFROSGdsdXZQc0",
+    "sources": [
+      {
+        "name": "feng_hsin",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TVV85alFIUVBUeVRuSEw1dFRNQ19yeTRJenpmMGpJNGdxemNGanZrQ2g0OV9ya3NfU25wV1AwTWZlSFJ1blFzWnZPNlJvd2psa0MtVTZkaTZHOUVUczlSb0hZVHkwdFROSGdsdXZQc01HdEExVWFR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-021",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How to Preserve the Prospects of Ukraine’s Iron Ore Sector - MY.UA",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQdzJaVEtFcElLa3pPOTZRX2tuSTZsVWRvUDBTRl9PQzFIMlVjb1dEM2pTWjRyMzNCTS1GSnA0Sm1VWFA0clJKUTZVemVjdTBnNmQ3VzF3b0RaMXFFTVpNaGllUUNTZnNId3g4TVB5d0",
+    "sources": [
+      {
+        "name": "google_steel_industry",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdzJaVEtFcElLa3pPOTZRX2tuSTZsVWRvUDBTRl9PQzFIMlVjb1dEM2pTWjRyMzNCTS1GSnA0Sm1VWFA0clJKUTZVemVjdTBnNmQ3VzF3b0RaMXFFTVpNaGllUUNTZnNId3g4TVB5d01nSVhNVWZYV0FmckRISzlTZm5PM1dVTk53YUhyWXRjcDNabW84b0R0UE1YT0J3MlpXY1EtcHM5UVJBSzB1aE1PVngwMGRhZHJzeDdZMFEzazdPZmlGWWR6QlpySmJVUdIBzwFBVV95cUxQMjNCU3FQRV9iMW4zQlVXMS1EXy1CT3FPcGJKSC1QZXluWVVvT2Jlc1VUcjVoQ2tyQk1jM3E4UjBVQVh3VWZRdHpGLVBBZnU5NVFKbEVFN2JHZjVsX2FOT0Z6Qm9KTGFNS0xFQXM0TEg0YjhqVWo3Q2JpZW1CYzVpSEJFQWxNbm8tUEN1SzV5UE5YNjdpZnhmS2ZHNVJ0VjVrYmU2UmNYZmlGS29vbFptTGVtLWZ3eHNPblRLRWNpYkdZMEVueVBFUVU1Mmh3QU0?oc=5",
         "type": "rss"
       }
     ]
@@ -1145,6 +1299,84 @@
       {
         "name": "reliance",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnVYakIySzRGa08wMjFrbnNQZTZMeGd4ZElvalhnSE5qTmt5VXcwbm5hZFc1QWl5MlBMTktCLUM1Y0tRMUhBMERBRE13MzZibF9VTjNyVGcxallYQzNORzBVdnpHQ1VUdnhUWkVOSzRoWm5CUTZMV1lhVDNQa2lyU3NaSjgyTUdqRjA5UzFmWXkzUzJuWHVERllkV05MNjZvNkRsRUt1TFRuWktPOTZiRTVyUW1RSnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "warrior_met-2026-12-24-045",
+    "date": "2026-12-24",
+    "companies": [
+      "warrior_met"
+    ],
+    "topics": [
+      "coking_coal_scrap"
+    ],
+    "impact": "neutral",
+    "title": "Warrior Met Coal Inc (WJ4.SG) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObUtrY19DaTZ0a0p2bnlqTFV1aTRwSGFnOHptRGlNbXNZSW5WM2F6dDZpN2JzbDBKMnZBR190X0ZSUnZOa1hsMWVKWXI5eWszRVdMcFdjRWR3WnZiRlRGTllLOTg?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "warrior_met",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObUtrY19DaTZ0a0p2bnlqTFV1aTRwSGFnOHptRGlNbXNZSW5WM2F6dDZpN2JzbDBKMnZBR190X0ZSUnZOa1hsMWVKWXI5eWszRVdMcFdjRWR3WnZiRlRGTllLOTg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "posco-2026-12-24-046",
+    "date": "2026-12-24",
+    "companies": [
+      "posco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "POSCO: Profits Are Up 36%, So Where Is The Cash (PKX) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWdrbnQ1T1JqOUVMUDZOR3hPZjFLOXpIQWlXZUFmRnRFN3BFbGNmT1VJR25BMnhkdmdWUTAydi1NWUVTbzV4RklMSTFUTEdub2hZYjlVODA1V09Hb21wQzhlZFhXdXZtMm9UeW40ak",
+    "sources": [
+      {
+        "name": "posco",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWdrbnQ1T1JqOUVMUDZOR3hPZjFLOXpIQWlXZUFmRnRFN3BFbGNmT1VJR25BMnhkdmdWUTAydi1NWUVTbzV4RklMSTFUTEdub2hZYjlVODA1V09Hb21wQzhlZFhXdXZtMm9UeW40akVVVHhkeFliTmxYVjhsdmhRNTdaS2g5WkliT0RWR3dHdzNfTElqWjdFbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cleveland_cliffs-2026-12-24-047",
+    "date": "2026-12-24",
+    "companies": [
+      "cleveland_cliffs"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Steelworkers ratify four-year deals with Cleveland-Cliffs, closing out 2026 bargaining cycle - Pittsburgh Business Times - The Business Journals",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVViOUU0SWhLRmlEazVOSDVWVVdiUXhKWll1VzRhdHg3SGdJTl9MTmJiTk1jX3VrM2VTdlV3cDczdDZGYi1iNWJHOURueTRtbUdlM2dQOWFpaWVwVDlXRE9FUnZ3MW1helpnVnVldW",
+    "sources": [
+      {
+        "name": "cleveland_cliffs",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVViOUU0SWhLRmlEazVOSDVWVVdiUXhKWll1VzRhdHg3SGdJTl9MTmJiTk1jX3VrM2VTdlV3cDczdDZGYi1iNWJHOURueTRtbUdlM2dQOWFpaWVwVDlXRE9FUnZ3MW1helpnVnVldWc0WjBmYmZLS1lHbWRvQnB0cEZzX1ZuQWVOVlVIVWp5Ny01NGs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cleveland_cliffs-2026-12-24-048",
+    "date": "2026-12-24",
+    "companies": [
+      "cleveland_cliffs"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cleveland-Cliffs Announces Full Ratification Of New United Steelworkers Labor Agreements - InkFreeNews.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0ZhaGlqaDJDYnBNZHJhY1g0NU5BalNjNlI2dXhvOFROck5IVWRvdUVzQV9JenBsNFNDc2xfTEZzLXZ3WUlsYld3UUlDTkJkcW01RTdCSDg2aTItbUFmVUQ3SXhyQWx6eVdweHpSR1",
+    "sources": [
+      {
+        "name": "cleveland_cliffs",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0ZhaGlqaDJDYnBNZHJhY1g0NU5BalNjNlI2dXhvOFROck5IVWRvdUVzQV9JenBsNFNDc2xfTEZzLXZ3WUlsYld3UUlDTkJkcW01RTdCSDg2aTItbUFmVUQ3SXhyQWx6eVdweHpSR1Y5SVduOHI3cEJUUXc3RXFsMXl1eFUyeTkwczZrX2xoeWNfNGs3MHNzQjZWS0ZwRjhGcGloUlBkUHh3ZGRWd1lfeGFueXVVLXRJekJReUlxenNhblVwNmRR?oc=5",
         "type": "rss"
       }
     ]
@@ -2058,6 +2290,42 @@
       {
         "name": "tata_steel",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaFJDRjRtRk1PLUt6dUV6MEs3aW9FUzNNM0dTQlNqUURSZlJoVHJlRXEtZTFqa000Qk92UkJOS3RaWUFUeldtVzN4cExSSkU2c05KbldDU3dSWW1LMzdNNmVrcUEycVc2N3loOVdzMUFYSUJ0VkNiTHlHak9PQnNSSFlSWWFrcGRIbndkaUJhQ1oyb3RqRkxnWU9MbUFycXBXcVJteExkYTRNVTh4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rio_tinto-2026-12-23-049",
+    "date": "2026-12-23",
+    "companies": [
+      "rio_tinto"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Rio Tinto Doubles Los Azules Stake in Deal With Stellantis - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2paRVFiRm94eWFFZUE1TUlpR1VieDB2SDNzQ1N4cDBMN1pId2t4Ynp2Y2xiTzNFSUNxVEJSdnlIaE5ZTkZ5V0UzMG10MDBMMEtiNl9RMGVrblZYTkhSdlEzZjJjbXVzRnIyOW1FRW",
+    "sources": [
+      {
+        "name": "rio_tinto",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2paRVFiRm94eWFFZUE1TUlpR1VieDB2SDNzQ1N4cDBMN1pId2t4Ynp2Y2xiTzNFSUNxVEJSdnlIaE5ZTkZ5V0UzMG10MDBMMEtiNl9RMGVrblZYTkhSdlEzZjJjbXVzRnIyOW1FRW1ENzk3NmxzdzB0VWR5OTF1WXlkWkZrdEQ4LVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rio_tinto-2026-12-23-050",
+    "date": "2026-12-23",
+    "companies": [
+      "rio_tinto"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "What Does Rio Tinto Group (LSE:RIO) Gaining A 35.4% Copper Stake Change? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVBzOHVSZG9meFRsVHByMGlkbUtSMlo2N2kxb2R4dllpR2FQVExnSzFRR2dGV2ZDa2d6eS1STkFwNDB1OWU2V1p0cC1tTmNqSnVyWUpKTXljTUk1ZTVvOEZWSDJ6b0hHN2RwbHktUV",
+    "sources": [
+      {
+        "name": "rio_tinto",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVBzOHVSZG9meFRsVHByMGlkbUtSMlo2N2kxb2R4dllpR2FQVExnSzFRR2dGV2ZDa2d6eS1STkFwNDB1OWU2V1p0cC1tTmNqSnVyWUpKTXljTUk1ZTVvOEZWSDJ6b0hHN2RwbHktUVpOZkFGOERkSmxxYkh0SGVTM2JpMk1Qa3ZBanI3SmtMSk80MzVRaWlCb2xn?oc=5",
         "type": "rss"
       }
     ]
@@ -4670,6 +4938,26 @@
       {
         "name": "us_steel",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUlKdFBSNVRHTHZfeDZuSUotRThPXzI0Vmlpc1FxaGJHZ2lwbVh1dGVRX3ctRDdGNmtuXzk5dWNPbHNkNkVKek9DeExUNk5CU1RMaWd3NkZPWjhXaklKTG9IUUxHU08tbVp5dERudVFzWTVfemlhNUNEcFBjT2FjdURkTzh4ZGRoYzJ1SmNrUkhMVUo1eloxcGNrV3VvNk0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "arcelormittal-2026-12-20-015",
+    "date": "2026-12-20",
+    "companies": [
+      "arcelormittal"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Licensable picture: People walk on a street in front of the ArcelorMittal steel plant in Liege - Reuters Connect",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb0Q4TzBacnRiVXE2QVNlbzRRY3QwX0VZMmhaX3Joc2ZKQTJscXZIMUp2SzZiWmV1MzhOaWs0dDJiY0treFZBZFpaM2JsekN1ckFGU2RTRTdMakpoaGFTd3M2TkQ4dUNuTnU3VFliUH",
+    "sources": [
+      {
+        "name": "arcelormittal",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb0Q4TzBacnRiVXE2QVNlbzRRY3QwX0VZMmhaX3Joc2ZKQTJscXZIMUp2SzZiWmV1MzhOaWs0dDJiY0treFZBZFpaM2JsekN1ckFGU2RTRTdMakpoaGFTd3M2TkQ4dUNuTnU3VFliUHVXZDhERC04OXl1NUttUGhnbDhqRHlWMXkzV25lbGJyZFNkWE94MkR4VGxMQnhDWEdENnJ3ZC01bFo4NHpPNGdyUnQwdnpSQ2c5b3NDaWhhenQ2bXdfMldYdENwdkU4ejdpeUdoUEQ3R3h0bWFWQzNuWXdoXzM2d1RJZ1VkTGxZQmlObVIzbDUzcmhn?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:36:25.793469Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "us_steel-2026-12-26-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "U.S. Steel Announces $475 Million Investment in Gary Works - The Chicago Crusader",
+      "companies": [
+        "us_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMmdWcE5QdFBiS2E0cVcyTGYzSHlBRVB5ZHZoS0VUZGtNUU9mN2QxTzRXUngxUDd4Vm5LUkNxMGNTVy1KTHU3aGJfZzhBNWRSLXdnQUw4SUhQVEI3R3FvWGRjV1ZDemlvaG1tNkxReXFLeTlPYXQxaVJCQ0lqbl8yemQ5aUd5YW1pUWdkNFBn?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Ukrainian ferroalloy plants have exhausted their safety margin — UkrFA",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://gmk.center/en/news/ukrainian-ferroalloy-plants-have-exhausted-their-safety-margin-ukrfa/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-26-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Marcegaglia prepares to start construction of €1.5 billion green steel plant in France",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://gmk.center/en/news/marcegaglia-prepares-to-start-construction-of-e1-5-billion-green-steel-plant-in-france/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "us_steel",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 474,
+    "dup_title": 309,
+    "too_old": 132,
+    "gate1_blocked": 6,
+    "gate2_blocked": 12,
+    "passed": 15,
+    "pass_rate": "9.1%",
+    "gate2_block_rate": "7.3%",
+    "gate2_samples": [
+      "BHP Group Limited: Copper Story Priced In, We Stay Neutral (BHP) - Seeking Alpha",
+      "BHP Group Ltd(BHP) Stock Price Today | Quotes & News - Moomoo",
+      "Rio Tinto (LSE:RIO) Stock Looks Fairly Valued As 74% Five Year Run Continues - Yahoo Finance",
+      "Where Did Nucor Stock’s Gains Really Come From? - Trefis",
+      "What Makes Nucor (NUE) a Strong Momentum Stock: Buy Now? - Nasdaq"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為U.S. Steel相關動態：「U.S. Steel Announces $475 Million Investment in Gary Work...」。主要關注主題為鋼鐵產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "U.S. Steel Announces $475 Million Investment in Gary Works - The Chicago Crus...（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Ukrainian ferroalloy plants have exhausted their safety margin — UkrFA（鋼鐵產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
