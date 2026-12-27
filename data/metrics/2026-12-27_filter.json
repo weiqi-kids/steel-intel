@@ -1,0 +1,16 @@
+{
+  "total_raw": 540,
+  "dup_title": 353,
+  "no_date": 0,
+  "too_old": 145,
+  "gate1_fail": 7,
+  "gate2_fail": 24,
+  "passed": 11,
+  "gate2_samples": [
+    "BHP Group Limited: Copper Story Priced In, We Stay Neutral (BHP) - Seeking Alpha",
+    "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+    "BHP Group Ltd(BHP) Stock Price Today | Quotes & News - Moomoo",
+    "McEwen Copper: Rio Tinto Increases Interest to 35.4% - Yahoo Finance",
+    "Rio Tinto (LSE:RIO) Stock Looks Fairly Valued As 74% Five Year Run Continues - Yahoo Finance"
+  ]
+}
