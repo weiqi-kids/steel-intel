@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:20:16.425885Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nucor-2026-12-28-006",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Nucor Has Raised Its Dividend for 54 Straight Years but Steel Dynamics Just Delivered a Bigger Raise - Yahoo Finance",
+      "companies": [
+        "nucor",
+        "steel_dynamics"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVndYSUpSNGpPUk5ZZnQ5blRDbzh4UEotLXd5RnhQSm15OUEwZHlBa3ZqQnBaVmhmdFlSRXhNZWZUSnRHSU1nR003UXBIRnd3UFR5Zl90Y2JHNE54c05BZWdsbWp5R3gzVTRSU3B0VVlwXzB4NWdoWjlUNU9GQ0pWajNmZE1OTmM0NEd2U1c0RVgtTTlYWUpoMEpVY0FJN00?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "nucor-2026-12-28-007",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Nucor Has Raised Its Dividend for 54 Straight Years but Steel Dynamics Just Delivered a Bigger Raise - 24/7 Wall St.",
+      "companies": [
+        "nucor",
+        "steel_dynamics"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQck42OXI5ZVNTTnpGMXl6REwxcy1HNXJUcnFES0pZdi1yU3QtMU56bXRBcXNFUXhhQ1lUano0bUJnRDN0S3ZnOEFieFFmMGJhZTJGUFNGZ0VOYS1qcFFEVHJNZ19VU0tJTFE4Uk8zejdBU1otRERpLXJqNTYxanZ1SEVMNTF1bWViQVhtU0VTeEZncUhlT1c5SGpCWE5RRlloOFNtUlJzT3ZlcGtrRFVqeHYzWk9jY2JCQW1IWVpXd3ZyNzBramZNaWswY0JnajV5V2JvS3hYMU1paWZ6?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tata_steel-2026-12-28-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Tata Steel rises Monday, outperforms competitors - MarketWatch",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRmU3bTFQOFBxRmh0aVZyakc4bVNHbmtlZUY5MjZxQkNwanRHbnE1dk9lcnhkdktKaDBkQUowVE5PeVNVV09DU29aLXFlSkNyWEV3VmdqS1dFZmR0ZHRfLUNKdUpfYzJLNkJMeW84NEVXNFFUN1dKLVlQd0dKUXpwZ21zcXFVdHFwUHFCQWRqRkdoUEZwaVlwUzYwTWNQOEpMV1FSRU9R?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "arcelormittal-2026-12-28-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Weekly Recap: ArcelorMittal shareholder plans buyback sales and Tauron targets Tameh deal - TradingView",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObDRYeGF6UkVGNHB5Qm5aQV9DUnc5R3pVd2JxMjAtQS1XU1ZHdjhucnBlM3NWQ3YyM0JIR25ISFAzOHJiUmI0WXJRSDlWV2V1Tzd0RkhRMkdma291RHRSRzFYZGN2b2NwbkZuTlFuSUc5UlRrc1RneFA5R25PV0x0X0JabmhlX0tEZUhaa2hIN3p5cGY5MWZiUmJHVlNCZzhzM3hSSlcyekZsTUVjcFZPbXV0aEg2T0o3cWRLQ0ZBcmN4U1ViZlk1T3hhMDNEdHhHSE56VEdIdlY1bEFHVFh2UTVremw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "tata_steel-2026-12-28-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "NCLT Cuttack Approves Merger Of Neelachal Ispat Nigam With Tata Steel - LiveLawBiz",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWlBTZXZBcVI1MklKM01ib01HQm9XeTNiRnJGNzBxeGJGNzRsMjFsLWNsM1hDOGVRS0Z5dzVMaTVjZkJJUDNjTmF0UzNnMHlXejQwSENFa2ZmbkFSaTFfcHpSbTVIUUFRQV94SDFzMEYydGFMNXdPV01NV1lRN1NhWW01N1oyV0sxa2N3V2RIQ090ZUtpSHJMRUJjVUhkb19CeGpLNEFiaDNtWTVWUUpNNXFyT1I4bS1fN0xTddIBwgFBVV95cUxNSkNuX0hkdjl4eUVQOXZxWmNqc2pnT3VpeWU1eHZUSGxUOTd6Ul94MmNFOTc5VDB1UGdSTmF6SEtOVWVlRXJlX1dLU2g4cG1HSWJ0UFZ3UWprQ0N6OVVTSkdYNEFjeUhLZEtCQVdmdk0zbjJSTlYyRElEckI3UGM1U2FNd21BTm9yMVRyMjBnbTZfOHk5cS1EVk5QakxTb3M3OXBWczBudl93V3hzWHFMUEp1U3NDZVNtQm53TXZoTERYdw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 20,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "steel_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity_utilization": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "nucor",
+      "to": "steel_dynamics",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 22,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 18,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tata_steel",
+        "count": 4
+      },
+      {
+        "id": "nucor",
+        "count": 2
+      },
+      {
+        "id": "steel_dynamics",
+        "count": 2
+      },
+      {
+        "id": "arcelormittal",
+        "count": 1
+      },
+      {
+        "id": "cleveland_cliffs",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 20
+      },
+      {
+        "id": "capacity_utilization",
+        "count": 2
+      },
+      {
+        "id": "steel_price",
+        "count": 1
+      },
+      {
+        "id": "trade_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 521,
+    "dup_title": 314,
+    "too_old": 142,
+    "gate1_blocked": 8,
+    "gate2_blocked": 24,
+    "passed": 33,
+    "pass_rate": "15.9%",
+    "gate2_block_rate": "11.6%",
+    "gate2_samples": [
+      "BHP Group Limited: Copper Story Priced In, We Stay Neutral (BHP) - Seeking Alpha",
+      "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+      "BHP Group Ltd(BHP) Stock Price Today | Quotes & News - Moomoo",
+      "Rio Tinto Group (LSE:RIO) Starts Battery Electric Haul Truck Trial - Simply Wall St",
+      "McEwen Copper: Rio Tinto Increases Interest to 35.4% - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 22 則事件，焦點為塔塔鋼鐵、Nucor、Steel Dynamics相關動態：「Nucor Has Raised Its Dividend for 54 Straight Years but S...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Nucor Has Raised Its Dividend for 54 Straight Years but Steel Dynamics Just D...（鋼鐵產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Nucor Has Raised Its Dividend for 54 Straight Years but Steel Dynamics Just D...（鋼鐵產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "鋼品價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
