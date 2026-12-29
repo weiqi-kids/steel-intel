@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:06:05.779557Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "fortescue-2026-12-29-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Record Ore Shipments, Smaller Final Dividend at Fortescue (ASX:FMG) - Kalkine",
+      "companies": [
+        "fortescue"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSG9kZGxEQTVfN2xTZl9YZTU4UThBdDhybTZTaDdvOVJDU1hzOEdNdlZwODF6eEtUVHhLSzZ0TWVIOHJqb3lJcWx4S1EtcUx0eFdOV1c2Tk9qMW1lcXhVTEVEQ1RpTjlGOVBmQ2p5NnNoVThBdC05NVFnS2tGcHZUYlRqY1V4cjFqREN6NzNIS0t3aEZ1cWltbEgtVmFHMGNZZ3Q2NTZESGUydVE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tata_steel-2026-12-29-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Tata Steel slips Tuesday, still outperforms market - MarketWatch",
+      "companies": [
+        "tata_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVphdlNhRGVzTlBfUXl5TUJfSlNoM21kU2w5Q3ZManRJNFFuTXRibXRMRTFMUVlxT0FHWmNWWW1RWmhOMjBoOTJYQzlBc0ozS2lQUFdPbFRaeGNGdkVKQkpkajVvRHhoeFVnODRrdFFsUWU4NnZVRmNoUXlxWTBUZ3JEdUIteUFqUC1zZnJRZkR3aWlKS0QzNno4a1JYX2ZGSTFtT3RWZjI?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "fortescue-2026-12-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Fortescue shares drop more than three per cent despite broader market rise - 재경일보",
+      "companies": [
+        "fortescue"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OcGFzVUx3bXQtdVNwZ203QWI1aktDYXVua29FcV91NFVGZUJoclBMeGlnOG9raC01NUtOT01TV0F0NzVDZjRCUUVPTVd1enVtMkRESC13c2owVGtDU1c0Zy1n?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Notification of share transactions by Lumen Investments S.à r.l - Yahoo Finance Singapore",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMzFOd28xbGJ1TlFETldWNGNFWld3X0ppVThhQWxvQzZCeXZZaFI3MHA4XzhnWTZjbnlvZDB5TVlUNXFyOFpEUlZKS1ZQSmxqenRGMXdMNjQ4ck05MDVRZDd2cGtZdXVHQ2pVcmlOMHRyRldDeVRudkFoSmhhVVN3Q3FuMnRUWGNIVVcxeDBNUUdzem5jaDJYcEFIVTRjbkk?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "arcelormittal-2026-12-29-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ArcelorMittal Mining Canada receives CAD 125 million federal funding for Port-Cartier projects - Yieh Corp.",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUotZWk0cXZqNUVlZDJCTUlTTGlHc1ctOGNIeFJGSDZ0bTVvclZfN2stU0VwUFJmV0ZUelJJRTRHTlRhTkJtR3dXY3puSTFabEFIVTRWWk9tVmpTZWtXTnV5a2xPQ0JORHhPMUV5S3JROXg1UkhldVBYWVdXQ0JsR0FkenN6U3VKcmp5aVI3eU1SdEh5ZWtyZ3BCMTVobWVjYXJvZUZ4WTdWUUFScDBqNUtpWTZOWDVha1lJSGJnWXdZVGZJ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 19,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.13,
+      "sentiment_7d_avg": null
+    },
+    "capacity_utilization": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "steel_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 22,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 17,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "tata_steel",
+        "count": 6
+      },
+      {
+        "id": "fortescue",
+        "count": 2
+      },
+      {
+        "id": "arcelormittal",
+        "count": 2
+      },
+      {
+        "id": "nucor",
+        "count": 2
+      },
+      {
+        "id": "posco",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 19
+      },
+      {
+        "id": "capacity_utilization",
+        "count": 1
+      },
+      {
+        "id": "steel_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 532,
+    "dup_title": 326,
+    "too_old": 148,
+    "gate1_blocked": 4,
+    "gate2_blocked": 25,
+    "passed": 29,
+    "pass_rate": "14.1%",
+    "gate2_block_rate": "12.1%",
+    "gate2_samples": [
+      "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) (BHP) Stock Pri",
+      "BHP Group Limited: Copper Story Priced In, We Stay Neutral (BHP) - Seeking Alpha",
+      "Rio Tinto (ASX:RIO): ASX 20 Miner Reshapes Its Portfolio - Kalkine Media",
+      "Can Rio Tinto’s Accelerating Copper Growth and Capital Discipline Drive Shareholder Value? - kalkine",
+      "SunCoke Energy (NYSE:SXC) - Stock Analysis - Simply Wall St"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 22 則事件，焦點為塔塔鋼鐵、FMG、安賽樂米塔爾相關動態：「Record Ore Shipments, Smaller Final Dividend at Fortescue...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Record Ore Shipments, Smaller Final Dividend at Fortescue (ASX:FMG) - Kalkine（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Tata Steel slips Tuesday, still outperforms market - MarketWatch（鋼鐵產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "鋼品價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
