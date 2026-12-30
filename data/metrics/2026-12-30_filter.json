@@ -1,0 +1,16 @@
+{
+  "total_raw": 382,
+  "dup_title": 230,
+  "no_date": 0,
+  "too_old": 109,
+  "gate1_fail": 6,
+  "gate2_fail": 13,
+  "passed": 24,
+  "gate2_samples": [
+    "JFE Holdings, Inc. (JFEEF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "JFE Holdings, Inc. (JFEEF) stock price, news, quote and history - Yahoo Finance UK",
+    "Cleveland-Cliffs Stock Rides A 10-Day Winning Streak To A 36% Gain - Trefis",
+    "Why Cleveland-Cliffs Stock Surged This Week - The Motley Fool",
+    "Cleveland-Cliffs Amends and Extends Asset-Based Lending Credit Facility - ABF Journal"
+  ]
+}
