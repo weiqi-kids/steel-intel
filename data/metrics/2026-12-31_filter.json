@@ -1,0 +1,16 @@
+{
+  "total_raw": 544,
+  "dup_title": 310,
+  "no_date": 0,
+  "too_old": 167,
+  "gate1_fail": 10,
+  "gate2_fail": 23,
+  "passed": 34,
+  "gate2_samples": [
+    "Why Is Rio Tinto Stock Trading Higher on Thursday? - TradingView",
+    "Why Is Rio Tinto Stock Trading Higher on Thursday? - Benzinga",
+    "What Is Rio Tinto Group (LSE:RIO) Gaining From This India Aluminium Venture? - Yahoo Finance",
+    "Rio Tinto (ASX:RIO): Kennecott Copper Extension and Portfolio Changes Shape December Update - Kalkin",
+    "CITIWARRANTS 5.7877 FMG 10-FEB-33 INSTAL MINI (ASX:FMGJON) - www.intelligentinvestor.com.au"
+  ]
+}

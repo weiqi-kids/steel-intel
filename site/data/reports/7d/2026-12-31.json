@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-31",
+  "date_range": {
+    "start": "2026-12-25",
+    "end": "2026-12-31"
+  },
+  "generated_at": "2026-12-31T15:53:55.230314Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "nucor-2026-12-28-006",
+      "date": "2026-12-28",
+      "title": "Nucor Has Raised Its Dividend for 54 Straight Years but Steel Dynamics Just Delivered a Bigger Raise - Yahoo Finance",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 92,
+      "last_week": 153,
+      "week_over_week_change": "-40%",
+      "sentiment_this_week": 0.07
+    },
+    "coking_coal_scrap": {
+      "this_week": 2,
+      "last_week": 4,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    },
+    "steel_price": {
+      "this_week": 3,
+      "last_week": 4,
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": 0.0
+    },
+    "trade_policy": {
+      "this_week": 6,
+      "last_week": 10,
+      "week_over_week_change": "-40%",
+      "sentiment_this_week": 0.08
+    },
+    "capacity_utilization": {
+      "this_week": 3,
+      "last_week": 3,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.17
+    }
+  },
+  "company_7d_summary": {
+    "rio_tinto": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "fortescue": {
+      "event_count": 6,
+      "sentiment_avg": 0.17,
+      "rank": 2
+    },
+    "warrior_met": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "cmc": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 7
+    },
+    "arcelormittal": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "nippon_steel": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "tata_steel": {
+      "event_count": 18,
+      "sentiment_avg": 0.11,
+      "rank": 1
+    },
+    "nucor": {
+      "event_count": 6,
+      "sentiment_avg": -0.08,
+      "rank": 4
+    },
+    "us_steel": {
+      "event_count": 5,
+      "sentiment_avg": 0.1,
+      "rank": 5
+    },
+    "steel_dynamics": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "cleveland_cliffs": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "gerdau": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "posco": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "tung_ho": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 14
+    },
+    "bhp": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 15
+    },
+    "reliance": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 16
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 140,
+        "last": 309,
+        "change_pct": -54.7
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-25",
+      "event_count": 24,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-26",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-27",
+      "event_count": 4,
+      "sentiment_avg": 0.12
+    },
+    {
+      "date": "2026-12-28",
+      "event_count": 28,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-29",
+      "event_count": 29,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-30",
+      "event_count": 25,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-31",
+      "event_count": 24,
+      "sentiment_avg": 0.02
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-25 ~ 2026-12-31）共 140 則事件，重點為「Nucor Has Raised Its Dividend for 54 Straight Y...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "力拓",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "FMG",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "安賽樂米塔爾",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
